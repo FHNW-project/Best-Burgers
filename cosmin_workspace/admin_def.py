@@ -43,10 +43,10 @@ for order_file in invoice_path.glob("*.csv"):
         elif this_week_monday <= order_date <= today:
             this_week_revenue = this_week_revenue + order_total 
 
-revenue_difference_this_week_vs_last_week = last_week_revenue - this_week_revenue
-revenue_difference_last_week_vs_two_weeks_ago = two_week_ago_revenue - last_week_revenue
-revenue_difference_two_weeks_ago_vs_three_weeks_ago = three_week_ago_revenue - two_week_ago_revenue
 revenue_difference_three_weeks_ago_vs_four_weeks_ago = four_week_ago_revenue - three_week_ago_revenue
+revenue_difference_two_weeks_ago_vs_three_weeks_ago = three_week_ago_revenue - two_week_ago_revenue
+revenue_difference_last_week_vs_two_weeks_ago = two_week_ago_revenue - last_week_revenue
+revenue_difference_this_week_vs_last_week = last_week_revenue - this_week_revenue
 
 print (last_week_revenue)
 print (this_week_revenue)
@@ -55,3 +55,27 @@ print (revenue_difference_last_week_vs_two_weeks_ago)
 print (revenue_difference_two_weeks_ago_vs_three_weeks_ago)
 print (revenue_difference_three_weeks_ago_vs_four_weeks_ago)
 
+#matplotlib here
+plt.style.use("tableau-colorblind10")
+
+
+week_labels = [
+    "4 weeks ago",
+    "3 weeks ago",
+    "2 weeks ago",
+    "Last week",
+    "This week"
+]
+
+week_revenues = [
+    four_week_ago_revenue,
+    three_week_ago_revenue,
+    two_week_ago_revenue,
+    last_week_revenue,
+    this_week_revenue
+]
+
+bars = plt.bar (week_labels, week_revenues)
+plt.title("Revenue by week")
+plt.ylabel("Revenue(CHF)")
+plt.show()
