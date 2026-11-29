@@ -1,0 +1,2 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261129-143939;Best Burgers;1;Self-service;2026-11-29;14:39:39;Andrei Cosmin;1;Custom burger;burger;;1;17.00;0.026;17.00;Sesame bun, Premium beef patty, Premium beef patty, Cheddar slice, Cheddar slice, Lettuce, Tomato slices, Cucumber slices, Onion in brine, Mayonnaise, Vegan aioli;0.0;17.00;0.00;17.00;0.43;default;
