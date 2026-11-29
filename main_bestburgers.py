@@ -32,8 +32,9 @@ while True:
                     #show the Ordering Menu
                     for number, text in filippo_workspace.extradef.ordering_menu.items():
                         print(f"{number}. {text}")
-                    # SELECTION PROMPT #                    
-                    print(pricing.subtotal_prompt(order))
+                    # SELECTION PROMPT #      
+                                  
+                    print(f"{pricing.subtotal_prompt(order)}")
                     menu_choice = input(f"Enter your selection:\n").strip()  
                     print(f"{LINE}\n") 
 

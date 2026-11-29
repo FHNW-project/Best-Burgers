@@ -7,6 +7,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(BASE_DIR))
 LINE = "="*50
 
+def nutrition_text(nutrition):
+    return (f"{nutrition['calories']:.0f} Kcal - Fat: {nutrition['fat']:.1f} g - "
+            f"Sugar: {nutrition['sugar']:.1f} g - Protein: {nutrition['protein']:.1f} g - "
+            f"Fiber: {nutrition['fiber']:.1f} g")
 
 #load the sizes from the csv file and changing the format from text to float number
 def load_sizes(filename="csv lists/sizes.csv"):
@@ -69,4 +73,7 @@ def menu_function(burger):
      size = choose_size()
      side = filippo_workspace.sides_def.side_function(size["price_factor"], size["nutrition_factor"])
      drink = filippo_workspace.drinks_def.drinks_function(size["price_factor"], size["nutrition_factor"])
-     return make_menu(burger, side, drink, size)
+     menu = make_menu(burger, side, drink, size)
+     print(f"Menu nutritional values: {nutrition_text(menu["nutritional_value"])}\n\n{LINE}")
+     return menu
+

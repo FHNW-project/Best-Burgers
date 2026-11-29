@@ -34,7 +34,10 @@ def order_recap(order):
           print(f"{number}. {item['name']} - CHF {item['price']:.2f}")
           if "ingredients" in item:
                print(f"   Ingredients: {', '.join(item['ingredients'])}")
+     print(f"   Nutrition: {filippo_workspace.menu_def.nutrition_text(item['nutritional_value'])}")
     total = sum(item["price"] for item in order)
+    total_nutrition = filippo_workspace.menu_def.add_nutrition(*[item["nutritional_value"] for item in order])
+    print(f"Total nutrition: {filippo_workspace.menu_def.nutrition_text(total_nutrition)}")
     print(f"Total: CHF {total:.2f}")
     order_confirmation = ask_yes_no(f"\nDo you confirm your order?\n")
     print(f"\n{LINE}\n")
