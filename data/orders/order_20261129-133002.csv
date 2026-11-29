@@ -1,0 +1,4 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261129-133002;Best Burgers;1;Self-service;2026-11-29;13:30:02;Filippo;1;Menu: Chicken Burger + Ketchup dip + Cola Zero;menu;Large;1;11.34;0.026;11.34;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;19.74;0.00;19.74;0.50;default;
+order_20261129-133002;Best Burgers;1;Self-service;2026-11-29;13:30:02;Filippo;2;Side salad (Small);side;Small;1;3.23;0.026;3.23;;0.0;19.74;0.00;19.74;0.50;default;
+order_20261129-133002;Best Burgers;1;Self-service;2026-11-29;13:30:02;Filippo;3;Beer (Large);drink;Large;1;5.17;0.026;5.17;;0.0;19.74;0.00;19.74;0.50;default;

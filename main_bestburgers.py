@@ -20,47 +20,68 @@ while True:
         #Do you want to place an order?
         answer = filippo_workspace.extradef.ask_yes_no(f"Would you like to place an Order? (Y/N)\n")
         print(f"{LINE}\n{SPACE}") 
-
+        #if cycle to confirm if customer has confirmed or not the order, and then start again with an empty order
         if answer:
-            ordering = True
+            order_confirmation = False
 
-            while ordering:
-                #show the Ordering Menu
-                for number, text in filippo_workspace.extradef.ordering_menu.items():
-                    print(f"{number}. {text}")
-# SELECTION PROMPT #                    
-                print(pricing.subtotal_prompt(order))
-                menu_choice = input(f"Enter your selection:\n").strip()  
-                print(f"{LINE}\n") 
+            while not order_confirmation:
+                order = []
+                ordering = True
 
-                while menu_choice not in filippo_workspace.extradef.ordering_menu:
-                    print("Invalid choice, please enter the number of your choice.")
-                    menu_choice = input(f"Enter the number:\n").strip()
-                    print(f"{SPACE}\n{LINE}") 
+                while ordering:
+                    #show the Ordering Menu
+                    for number, text in filippo_workspace.extradef.ordering_menu.items():
+                        print(f"{number}. {text}")
+                    # SELECTION PROMPT #                    
+                    print(pricing.subtotal_prompt(order))
+                    menu_choice = input(f"Enter your selection:\n").strip()  
+                    print(f"{LINE}\n") 
 
-                if menu_choice in ("1","2"):
-                    if menu_choice == "1":
-                        burger = filippo_workspace.customburger_def.customburger_function()
+                    while menu_choice not in filippo_workspace.extradef.ordering_menu:
+                        print("Invalid choice, please enter the number of your choice.")
+                        menu_choice = input(f"Enter the number:\n").strip()
+                        print(f"{SPACE}\n{LINE}") 
+
+                    if menu_choice in ("1","2"):
+                        if menu_choice == "1":
+                            burger = filippo_workspace.customburger_def.customburger_function()
+                        else:
+                            burger = filippo_workspace.presetburger_def.presetburger_function()
+
+                        if filippo_workspace.extradef.ask_yes_no(f"\nWould you like to make a Menu?\n"):
+                            order.append(filippo_workspace.menu_def.menu_function(burger))
+                        else:
+                            order.append(burger)
+                    elif menu_choice == "3":
+                        order.append(filippo_workspace.onlysideanddrink_def.onlyside_function())
+
+                    elif menu_choice == "4":
+                        order.append(filippo_workspace.onlysideanddrink_def.onlydrink_function())
+
+                    ordering = filippo_workspace.extradef.ask_yes_no(f"Would you like to order something else? (Y/N)\n")
+                    print(f"\n{LINE}")
+
+                print(f"Order for {customer_name}")
+                order_confirmation = filippo_workspace.extradef.order_recap(order)
+
+                if not order_confirmation:
+                    if filippo_workspace.extradef.ask_yes_no(f"Would you like to start your order again? (Y/N)\n"):
+                        print("")
+                        print(f"\n No problem, let's start your order again.")
+                        print(LINE)
+
                     else:
-                        burger = filippo_workspace.presetburger_def.presetburger_function()
+                        order = []
+                        print(f"\nYour order has been cancelled, {customer_name}.")
+                        print(f"\n{LINE}")
+                        break
 
-                    if filippo_workspace.extradef.ask_yes_no(f"\nWould you like to make a Menu?\n"):
-                        order.append(filippo_workspace.extradef.menu_function(burger))
-                    else:
-                        order.append(burger)
-                elif menu_choice == "3":
-                    order.append(filippo_workspace.onlysideanddrink_def.onlyside_function())
+            # HERE WE MUST CONTINUE THE PROGRAM > WHEN NO > THIS IS YOUR ORDER TOTAL > PAY? DISCOUNT? CANCEL?
+            # AND AFTER PAYMENT > LEAVE A REVIEW FROM 1 TO 5 !!!.
 
-                elif menu_choice == "4":
-                    order.append(filippo_workspace.onlysideanddrink_def.onlydrink_function())
-
-                ordering = filippo_workspace.extradef.ask_yes_no(f"Would you like to order something else? (Y/N)\n")
-                print(f"\n {LINE}")
-
-                # HERE WE MUST CONTINUE THE PROGRAM > WHEN NO > THIS IS YOUR ORDER TOTAL > PAY? DISCOUNT? CANCEL?
-                # AND AFTER PAYMENT > LEAVE A REVIEW FROM 1 TO 5 !!!
         else:
             print(f"See you the next time {customer_name}.")
+            break
 
 # HERE THE SAVE_INVOICE BEGINS #
         if order:
