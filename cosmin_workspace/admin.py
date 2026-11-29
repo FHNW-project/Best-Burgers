@@ -1,5 +1,7 @@
 import time
 from getpass import getpass
+from cosmin_workspace.admin_def import sales_overview
+
 
 def admin_login():
     failed_attempts = 0
@@ -29,7 +31,7 @@ def admin_menu():
     print ("8: Return to main menu") # Exit admin panel
     selected = input("which menu you want to access? \n")
     if selected == "1":
-        print ("menu 1")
+        sales_overview()
     elif selected == "2":
         print ("menu 2")
     elif selected == "3":
