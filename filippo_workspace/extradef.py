@@ -16,8 +16,8 @@ ordering_menu = {
 
 
 def ask_yes_no(question):
-    answer= input(question).strip().lower()
-    while answer not in ("yes", "ye", "y", "no", "n"):
+    answer= input(f"{question}1. Yes\n2. No\n\n").strip().lower()
+    while answer not in ("yes", "ye", "y", "1", "no", "n", "2"):
         print("")
         print("Invalid choice, please answer yes or no.")
         answer= input(question).strip().lower()

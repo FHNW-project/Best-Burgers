@@ -18,7 +18,7 @@ while True:
         print(f"Welcome to Best burger {customer_name}!")
         print("")
         #Do you want to place an order?
-        answer = filippo_workspace.extradef.ask_yes_no(f"Would you like to place an Order? (Y/N)\n")
+        answer = filippo_workspace.extradef.ask_yes_no(f"Would you like to place an Order?\n")
         print(f"{LINE}\n{SPACE}") 
         #if cycle to confirm if customer has confirmed or not the order, and then start again with an empty order
         if answer:
@@ -80,8 +80,7 @@ while True:
             # AND AFTER PAYMENT > LEAVE A REVIEW FROM 1 TO 5 !!!.
 
         else:
-            print(f"See you the next time {customer_name}.")
-            break
+            print(f"See you the next time {customer_name}.\n{LINE}\n")
 
 # HERE THE SAVE_INVOICE BEGINS #
         if order:
