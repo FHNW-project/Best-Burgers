@@ -81,6 +81,7 @@ def presetburger_function():
         "type": "burger",
         "name": chosen["name"],
         "price": chosen["price"],
+        "ingredients": [ingredients_by_id[i]["name"] for i in chosen["ingredient_ids"]],
         "nutritional_value": chosencalories
     }
     #printing the name of the preset burger that the customer choose

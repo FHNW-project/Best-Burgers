@@ -7,6 +7,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(BASE_DIR))
 LINE = "="*50
 
+ordering_menu = {
+    "1": "Order a Custom made Burger",
+    "2": "Order a Preset Burger",
+    "3": "Go directly to Sides",
+    "4": "Go directly to Drinks"
+}
+
 #load the sizes from the csv file and changing the format from text to float number
 def load_sizes(filename="csv lists/sizes.csv"):
     sizes=[]

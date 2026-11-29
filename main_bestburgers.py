@@ -8,12 +8,7 @@ import order_save
 LINE = "="*50
 SPACE = " "*50
 ##### USER INTERFACE ELEMENTS #####
-ordering_menu = {
-    "1": "Order a Custom made Burger",
-    "2": "Order a Preset Burger",
-    "3": "Go directly to Sides",
-    "4": "Go directly to Drinks"
-}
+
 
 while True:
     order = []   # every new customer starts with an empty order
@@ -31,15 +26,14 @@ while True:
 
             while ordering:
                 #show the Ordering Menu
-                for number, text in ordering_menu.items():
+                for number, text in filippo_workspace.extradef.ordering_menu.items():
                     print(f"{number}. {text}")
-                    print("")
 # SELECTION PROMPT #                    
                 print(pricing.subtotal_prompt(order))
                 menu_choice = input(f"Enter your selection:\n").strip()  
                 print(f"{LINE}\n") 
 
-                while menu_choice not in ordering_menu:
+                while menu_choice not in filippo_workspace.extradef.ordering_menu:
                     print("Invalid choice, please enter the number of your choice.")
                     menu_choice = input(f"Enter the number:\n").strip()
                     print(f"{SPACE}\n{LINE}") 
@@ -50,7 +44,7 @@ while True:
                     else:
                         burger = filippo_workspace.presetburger_def.presetburger_function()
 
-                    if filippo_workspace.extradef.ask_yes_no(f"{LINE}\n \nWould you like to make a Menu?\n"):
+                    if filippo_workspace.extradef.ask_yes_no(f"\nWould you like to make a Menu?\n"):
                         order.append(filippo_workspace.extradef.menu_function(burger))
                     else:
                         order.append(burger)

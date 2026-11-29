@@ -6,7 +6,7 @@ from cosmin_workspace.nutritional_calc import nutritional_calculator
 import pricing
 
 question = extradef.ask_yes_no
-nextstep = "Then let's go to the next step!"
+nextstep = "Let's go to the next step!"
 burgercomplete = "Perfect, you have finished your Dream's Burger. This are the ingredients that you choose:"
 LINE = "="*50
 
@@ -51,9 +51,8 @@ def customburger_recap(ingredients, ids):
     print("")
     print(f"Total calories: {nutritional_value["calories"]:,.0f} Kcal - Fat {nutritional_value["fat"]:,.1f} - Sugar: {nutritional_value["sugar"]:,.1f} - Protein: {nutritional_value["protein"]:,.1f} - Fiber: {nutritional_value["fiber"]:,.1f}")
     print("")
-    print(f"Total: {price:,.2f} CHF")
+    print(pricing.subtotal_burger(ids, ingredients_by_id))
     print(LINE)
-    print("")
     return price, nutritional_value
 
 def customburger_function():
@@ -63,11 +62,10 @@ def customburger_function():
     #print buns list 
     print("Which bun do you want?")
     for number, item in buns.items():
-        print (f"{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']}")
+        print (f"\n{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']}")
     #choice of the buns
     print ("")
     bun_choice = input(f"Enter the number of your desired Bun:\n").strip()
-    print("")
     while bun_choice not in buns:
         print("Invalid choice, please be aware that only digits are accepted.")
         bun_choice = input("Enter the number of your desired Bun: ").strip()
@@ -76,17 +74,16 @@ def customburger_function():
     customburger_ingredients.append(buns[bun_choice]["name"])
     ingredients_ids.append(buns[bun_choice]["id"])
     burger_recap = customburger_recap(customburger_ingredients, ingredients_ids)
-    print(f"\n{LINE}\n{nextstep}\n{LINE}\n \n")
+    print(f"\n{nextstep}\n{LINE} \n")
 
     #choice if customer desire a patty or not
     patty_question = question(f"Would you like to add a patty to your burger? yes/no:\n")
     # if yes print list of the patties
     while patty_question: #mean while the question is True entere in the while circle
         for number, item in patties.items():
-            print (f"{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
     #choice of the patties
-        print("")
-        patty_choice = input(f"Enter the number of the desired Patty:\n").strip()
+        patty_choice = input(f"\nEnter the number of the desired Patty:\n").strip()
         while patty_choice not in patties:
             print("Invalid choice, please be aware that only digits are accepted.")
             patty_choice = input(f"Enter the number of the desired patty:\n").strip()
@@ -94,8 +91,8 @@ def customburger_function():
         customburger_ingredients.append(patties[patty_choice]["name"])
         ingredients_ids.append(patties[patty_choice]["id"])
         burger_recap = customburger_recap(customburger_ingredients, ingredients_ids)
-        patty_question = question(f"Would you like to add another patty to your burger? yes/no:\n")
-    print(f"\n{nextstep}\n \n")
+        patty_question = question(f"\nWould you like to add another patty to your burger? yes/no:\n")
+    print(f"\n{nextstep}\n{LINE} \n")
 
     #choice if customer want cheese or not
     cheese_question = question(f"Would you like to add a slice of cheese to your Burger? yes/no:\n")
@@ -103,18 +100,18 @@ def customburger_function():
     print("")
     while cheese_question:
         for number, item in cheeses.items():
-            print (f"{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
     #choice of the cheese
-        cheese_choice = input(f"Enter the number of the desired type of Cheese:\n").strip()
+        cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
         while cheese_choice not in cheeses:
             print ("Invalid choice, please be aware that only digits are accepted.")
-            cheese_choice = input(f"Enter the number of the desired type of Cheese:\n").strip()
+            cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
     #adding the selected cheese to the ingredient list
         customburger_ingredients.append(cheeses[cheese_choice]["name"])
         ingredients_ids.append(cheeses[cheese_choice]["id"])
         burger_recap = customburger_recap(customburger_ingredients, ingredients_ids)
-        cheese_question = question(f"Would you like to add another slice of cheese to your Burger? yes/no:\n")
-    print(f"\n{nextstep}\n \n")
+        cheese_question = question(f"\nWould you like to add another slice of cheese to your Burger? yes/no:\n")
+    print(f"\n{nextstep}\n{LINE} \n")
 
     #choice if customer want a vegetables or not
     vegetable_question = question(f"Would you like to add vegetables to your Burger? Yes/No:\n")
@@ -122,35 +119,35 @@ def customburger_function():
     print("")
     while vegetable_question:
         for number, item in vegetables.items():
-            print(f"{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
+            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
     #choice of the vegetables
-        vegetable_choice = input(f"Enter the number of the desired vegetables:\n").strip().lower()
+        vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
         while vegetable_choice not in vegetables:
             print("Invalid choice, please be aware that only digits are accepted.")
-            vegetable_choice = input(f"Enter the number of the desired vegetables:\n").strip().lower()
+            vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
         #adding the selected vegetables to the ingredient list
         customburger_ingredients.append(vegetables[vegetable_choice]["name"])
         ingredients_ids.append(vegetables[vegetable_choice]["id"])
         burger_recap = customburger_recap(customburger_ingredients, ingredients_ids)
-        vegetable_question = question(f"Would you like to add another vegetable to your Burger? yes/no:\n")
-    print(f"\n{nextstep}\n \n")
+        vegetable_question = question(f"\nWould you like to add another vegetable to your Burger? yes/no:\n")
+    print(f"\n{nextstep}\n{LINE} \n")
 
     #choice if customer want a sauce or not
     sauce_question = question(f"Would you like to add a sauce to your burger? Yes/No:\n")
     #print list of available sauces
     while sauce_question:
         for number, item in sauces.items():
-            print(f"{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
+            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
     #choice of the sauce
-        sauce_choice = input(f"Enter the number of the desired sauce:\n").strip().lower()
+        sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
         while sauce_choice not in sauces:
             print("Invalid choice, please be aware that only digits are accepted.")
-            sauce_choice = input(f"Enter the number of the desired sauce:\n").strip().lower()
+            sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
         #adding the selected sauce to the ingredient list
         customburger_ingredients.append(sauces[sauce_choice]["name"])
         ingredients_ids.append(sauces[sauce_choice]["id"])
         burger_recap = customburger_recap(customburger_ingredients, ingredients_ids)
-        sauce_question = question(f"Would you like to add another sauce to your burger? Yes/No:\n")
+        sauce_question = question(f"\nWould you like to add another sauce to your burger? Yes/No:\n")
     custom_calories = nutritional_calculator(ingredients_ids)
     burger_price = sum(ingredients_by_id[i]["price"] for i in ingredients_ids)
 
