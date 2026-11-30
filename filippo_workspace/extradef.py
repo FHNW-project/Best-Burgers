@@ -21,7 +21,7 @@ def ask_yes_no(question):
         print("")
         print("Invalid choice, please answer yes or no.")
         answer= input(question).strip().lower()
-    return answer in ("yes", "ye", "y")
+    return answer in ("yes", "ye", "y", "1")
 
 def order_recap(order):
     for number, item in enumerate(order, start=1):
