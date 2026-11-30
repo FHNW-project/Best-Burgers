@@ -1,12 +1,12 @@
 import time
 from getpass import getpass
-from cosmin_workspace.admin_def import sales_overview
+from cosmin_workspace.admin_def import *
 
 
 def admin_login():
     failed_attempts = 0
     while failed_attempts < 3:
-        password = getpass("Please enter the password: ", echo_char="*")
+        password = getpass("Please enter the password: ")
         if password == "Password123!":
             print ("Welcome to the admin panel\n")
             admin_menu()
@@ -33,7 +33,7 @@ def admin_menu():
     if selected == "1":
         sales_overview()
     elif selected == "2":
-        print ("menu 2")
+        burger_popularity()
     elif selected == "3":
         print ("menu 3")
     elif selected == "4":

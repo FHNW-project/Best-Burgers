@@ -2,10 +2,13 @@ import csv
 from pathlib import Path
 import datetime as dt
 import matplotlib.pyplot as plt
+import operator as op
+import numpy as np
+
+path =  Path("data/orders")
 
 #definition for option 1 from admin menu: Sales Overview
 def sales_overview():
-    invoice_path = Path("data/orders")
 
     #time variables
     today = dt.datetime.now().date()
@@ -22,7 +25,7 @@ def sales_overview():
     three_week_ago_revenue = 0
     four_week_ago_revenue = 0
 
-    for order_file in invoice_path.glob("*.csv"):
+    for order_file in path.glob("*.csv"):
     #    print(order_file.name) - test if file names are well
 
     #calculate each week revenue
@@ -131,4 +134,39 @@ def sales_overview():
     plt.title("Revenue by week")
     plt.bar_label(bars, labels = week_diff_change)
     plt.ylabel("Revenue(CHF)")
+    plt.show()
+
+
+#definition 2 for burger popularity
+def burger_popularity():
+
+    custom_burger_count = 0
+    preset_burger_count = 0
+
+#look for burgers
+    for order_file in path.glob("*.csv"):
+
+        with open (order_file, mode= "r", encoding= "utf-8") as csv_file:
+            csv_file_reader = csv.DictReader(csv_file, delimiter=";")
+            for one_row in csv_file_reader:
+                burger_type = one_row["item_name"] #checks the item name
+                burger_type_format = burger_type.lower() 
+                if op.contains(burger_type_format, "burger"): #checks if burger exist in item_name
+                    if op.contains(burger_type_format, "custom burger"):
+#do the math for burgers if they exist
+                        custom_burger_count = custom_burger_count + 1
+                    else:
+                        preset_burger_count = preset_burger_count + 1
+                        
+    #matplotlib pie
+    plt.style.use('_mpl-gallery-nogrid')
+    
+    burger_count = [
+        custom_burger_count,
+        preset_burger_count
+    ]
+    
+    plt.title("Custom burgers VS Preset burgers")
+    burger_labels = ["Custom burgers", "Preset burgers"]
+    plt.pie(burger_count, labels = burger_labels)
     plt.show()
