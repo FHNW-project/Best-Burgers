@@ -19,7 +19,7 @@ while True:
         print("")
         #Do you want to place an order?
         answer = filippo_workspace.extradef.ask_yes_no(f"Would you like to place an Order?\n")
-        print(f"{LINE}\n{SPACE}") 
+        print(f"{LINE}\n") 
         #if cycle to confirm if customer has confirmed or not the order, and then start again with an empty order
         if answer:
             order_confirmation = False
@@ -41,7 +41,7 @@ while True:
                     while menu_choice not in filippo_workspace.extradef.ordering_menu:
                         print("Invalid choice, please enter the number of your choice.")
                         menu_choice = input(f"Enter the number:\n").strip()
-                        print(f"{SPACE}\n{LINE}") 
+                        print(f"\n{LINE}") 
 
                     if menu_choice in ("1","2"):
                         if menu_choice == "1":
