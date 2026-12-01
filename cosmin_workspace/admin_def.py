@@ -158,15 +158,28 @@ def burger_popularity():
                     else:
                         preset_burger_count = preset_burger_count + 1
                         
-    #matplotlib pie
-    plt.style.use('_mpl-gallery-nogrid')
-    
-    burger_count = [
+
+# matplotlib pie
+    plt.style.use("_mpl-gallery-nogrid")
+
+    values = [
         custom_burger_count,
         preset_burger_count
     ]
-    
-    plt.title("Custom burgers VS Preset burgers")
-    burger_labels = ["Custom burgers", "Preset burgers"]
-    plt.pie(burger_count, labels = burger_labels)
+
+    labels = [
+        "Custom Burger",
+        "Preset Burger"
+    ]
+
+    def make_autopct(values):
+        total = sum(values)
+
+        def format_pie(percentage):
+            count = round(percentage * total / 100)
+            return f"{count} ({percentage:.1f}%)"
+
+        return format_pie
+
+    plt.pie(values, labels=labels, autopct=make_autopct(values))
     plt.show()
