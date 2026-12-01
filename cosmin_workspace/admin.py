@@ -1,6 +1,7 @@
 import time
 from getpass import getpass
 from cosmin_workspace.admin_def import *
+from cosmin_workspace.inventory_work import inventory_report
 
 
 def admin_login():
@@ -24,8 +25,6 @@ def admin_menu():
     while "selected" != 8:
         print ("1: Sales overview") # Weekly revenue and total orders
         print ("2: Burger popularity") # Custom vs preset burgers
-        print ("3: Order comparison") # Number of orders this week vs last week
-        print ("4: Revenue comparison") # Revenue this week vs last week, including percentage change
         print ("5: Customer satisfaction") # Average weekly rating and comparison with the previous week
         print ("6: Inventory") # Remaining quantities of ingredients
         print ("7: Best-selling burgers") # Top 3 most popular preset burgers
@@ -37,12 +36,10 @@ def admin_menu():
             burger_popularity()
         elif selected == "3":
             print ("menu 3")
-        elif selected == "4":
-            print ("menu 4")
         elif selected == "5":
             print ("menu 5")
         elif selected == "6":
-            print ("menu 6")
+            inventory_report()
         elif selected == "7":
             print ("menu 7")
         elif selected == "8":
