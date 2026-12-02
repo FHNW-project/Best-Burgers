@@ -11,8 +11,21 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(BASE_DIR))
 
 from cosmin_workspace.nutritional_calc import nutritional_calculator
-from .customburger_def import ingredients, ingredients_by_id
 
+#load ingredients from Csv file
+def load_ingredients(filename="csv lists/ingredients.csv"):
+    ingredients = []
+    with open(filename, newline="", encoding="utf=8") as f:
+        for row in csv.DictReader(f):
+            row["price"] = float(row["price"])
+            row["calories"]=int(row["calories"])
+            row["quantity"] = int(row["quantity"])
+            ingredients.append(row)
+    return ingredients
+
+#connecting the ingredient by the id to the ingredient name
+ingredients = load_ingredients()
+inventory.register("csv lists/ingredients.csv", ingredients)
 
 ingredients_by_id = {i["id"]: i for i in ingredients}
 
