@@ -11,7 +11,7 @@ patty_pork,patty,Pork patty,3.5,310,23.0,0.5,25.0,0.0,none,1000
 cheese_cheddar,cheese,Cheddar slice,0.9,110,9.0,0.1,7.0,0.0,milk,998
 cheese_emmental,cheese,Emmental slice,1.0,100,7.8,0.1,7.5,0.0,milk,999
 cheese_vegan,cheese,Vegan cheese slice,1.1,80,6.5,0.2,0.5,0.5,none,999
-veg_lettuce,vegetable,Lettuce,0.4,5,0.1,0.3,0.4,0.4,none,998
+veg_lettuce,vegetable,Lettuce,0.4,5,0.1,0.3,0.4,0.4,none,1
 veg_tomato,vegetable,Tomato slices,0.5,9,0.1,1.5,0.4,0.5,none,998
 veg_cucumber,vegetable,Cucumber slices,0.4,7,0.1,1.0,0.3,0.3,none,1000
 veg_pickles,vegetable,Pickles,0.5,6,0.1,1.0,0.3,0.6,none,999
