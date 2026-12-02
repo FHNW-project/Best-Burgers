@@ -43,7 +43,7 @@ def drinks_function(price_factor = 1.0, nutrition_factor = 1.0):
     print("")
     drinks_choice= input(f"Enter the number of the desired Drink:\n").strip()
     print(f"\n{LINE}")
-    while drinks_choice not in drinks_menu or drinks_menu[drinks_choice]["quantity"] <= 0:
+    while drinks_choice not in drinks_menu:
         print("")
         print("Invalid choice, be aware that only the digits in the list can be enter.")
         drinks_choice=input(f"Enter the number of the desired Drink:\n").strip()
