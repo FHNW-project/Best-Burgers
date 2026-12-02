@@ -1,9 +1,6 @@
 import sys
-import csv
 from pathlib import Path
 import filippo_workspace
-from cosmin_workspace import inventory
-
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(BASE_DIR))

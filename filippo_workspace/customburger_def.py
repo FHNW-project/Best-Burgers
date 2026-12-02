@@ -8,7 +8,6 @@ from cosmin_workspace import inventory
 
 question = extradef.ask_yes_no
 nextstep = "Let's go to the next step!"
-burgercomplete = "Perfect, you have finished your Dream's Burger. This are the ingredients that you choose:"
 LINE = "="*50
 
 BASE_DIR = Path(__file__).resolve().parent.parent

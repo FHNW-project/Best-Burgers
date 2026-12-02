@@ -1,5 +1,4 @@
 import sys
-import csv
 from pathlib import Path
 import filippo_workspace
 
