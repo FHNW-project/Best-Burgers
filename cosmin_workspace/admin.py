@@ -1,7 +1,6 @@
 import time
 from getpass import getpass
 from cosmin_workspace.admin_def import *
-from cosmin_workspace.inventory_work import inventory_report
 
 
 def admin_login():
@@ -36,8 +35,8 @@ def admin_menu():
             burger_popularity()
         elif selected == "3":
             print ("3: Customer satisfaction")
-        elif selected == "4":
-            inventory_report()
+#        elif selected == "4":
+#           inventory_report()
         elif selected == "5":
             previous_orders()
         elif selected == "6":
