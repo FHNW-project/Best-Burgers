@@ -1,0 +1,3 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261201-155646;Best Burgers;1;Self-service;2026-12-01;15:56:46;andu;1;Menu: Chicken Burger + Chicken nuggets + Cola Zero;menu;Medium;1;15.40;0.026;15.40;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;21.72;0.00;21.72;0.55;default;
+order_20261201-155646;Best Burgers;1;Self-service;2026-12-01;15:56:46;andu;2;Chicken nuggets (Large);side;Large;1;6.32;0.026;6.32;;0.0;21.72;0.00;21.72;0.55;default;

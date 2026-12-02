@@ -1,0 +1,2 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261202-131401;Best Burgers;1;Self-service;2026-12-02;13:14:01;Andu;1;Iced tea (Large);drink;Large;1;4.02;0.026;4.02;;0.0;4.02;0.00;4.02;0.10;default;

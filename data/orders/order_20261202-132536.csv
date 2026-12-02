@@ -1,0 +1,2 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261202-132536;Best Burgers;1;Self-service;2026-12-02;13:25:36;Andu;1;Menu: Fish Burger + Chicken nuggets + Cola Zero;menu;Large;1;16.55;0.026;16.55;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;16.55;0.00;16.55;0.42;default;
