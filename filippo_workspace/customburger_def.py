@@ -4,6 +4,7 @@ from pathlib import Path
 from . import extradef
 from cosmin_workspace.nutritional_calc import nutritional_calculator
 import pricing
+from cosmin_workspace import inventory
 
 question = extradef.ask_yes_no
 nextstep = "Let's go to the next step!"
@@ -21,6 +22,7 @@ def load_ingredients(filename="csv lists/ingredients.csv"):
             for row in csv.DictReader(f):
                 row["price"] = float(row["price"])
                 row["calories"]=int(row["calories"])
+                row["quantity"] = int(row["quantity"])
                 ingredients.append(row)
         return ingredients
     except:
@@ -28,6 +30,8 @@ def load_ingredients(filename="csv lists/ingredients.csv"):
 
 #connecting the ingredient by the id to the ingredient name
 ingredients = load_ingredients()
+inventory.register("csv lists/ingredients.csv", ingredients)
+
 ingredients_by_id = {i["id"]: i for i in ingredients}
 
 #splitting the ingredients by category
@@ -156,6 +160,7 @@ def customburger_function():
          "type": "burger",
          "name": "Custom burger",
          "price": burger_price,
+         "ids": ingredients_ids,
          "ingredients": customburger_ingredients,
          "nutritional_value": custom_calories
     }

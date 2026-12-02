@@ -2,6 +2,7 @@ import sys
 import csv
 from pathlib import Path
 import filippo_workspace
+from cosmin_workspace import inventory
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -23,6 +24,7 @@ def side_size(side, size):
         "name": f"{side["name"]} ({size["size"]})",
         "size": size["size"],
         "price": round(price, 2),
+        "ids": side["ids"],
         "nutritional_value": {name: round(value, 1) for name, value in nutrition.items()},
     }
 
@@ -42,5 +44,6 @@ def drink_size(drink, size):
         "name": f"{drink["name"]} ({size["size"]})",
         "size": size["size"],
         "price": round(price, 2),
+        "ids": drink["ids"],
         "nutritional_value": {name: round(value, 1) for name, value in nutrition.items()},
     }

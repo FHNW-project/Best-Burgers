@@ -1,6 +1,7 @@
 import sys
 import csv
 from pathlib import Path
+from cosmin_workspace import inventory
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
@@ -16,10 +17,12 @@ def load_drinks(filename="csv lists/drinks.csv"):
         for row in csv.DictReader(f):
             row["price"]= float(row["price"])
             row["calories"]= int(row["calories"])
+            row["quantity"] = int(row["quantity"])
             drinks.append(row)
     return drinks
 
 drinks = load_drinks()
+inventory.register("csv lists/drinks.csv", drinks)
 #creating the drinks menu and giving a sequence number to the drinks
 def drinks_menu_for():
     return{str(number): item for number, item in enumerate(drinks, start=1)}
@@ -51,7 +54,8 @@ def drinks_function(price_factor = 1.0, nutrition_factor = 1.0):
     return {
         "type": "drink",
         "name": chosen["name"], 
-        "price": chosen["price"], 
+        "price": chosen["price"],
+        "ids": [chosen["id"]],
         "nutritional_value": {
             "calories": float(chosen["calories"]), 
             "fat": float(chosen["fat"]), 

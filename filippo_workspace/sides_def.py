@@ -1,6 +1,7 @@
 import sys
 import csv
 from pathlib import Path
+from cosmin_workspace import inventory
 
 LINE = "="*50
 
@@ -13,10 +14,13 @@ def load_sides(filename="csv lists/sides.csv"):
         for row in csv.DictReader(f):
             row["price"] = float(row["price"])
             row["calories"] = int(row["calories"])
+            row["quantity"] = int(row["quantity"])
             sides.append(row)
     return sides
 
 sides = load_sides()
+inventory.register("csv lists/sides.csv", sides)
+
 #creating the menu for the sides
 def sides_menu_for():
     return{str(number): item for number, item in enumerate(sides, start =1)}
@@ -46,7 +50,8 @@ def side_function(price_factor = 1.0, nutrition_factor = 1.0):
     return{
         "type": "Side",
         "name": chosen["name"], 
-        "price": float(chosen["price"]), 
+        "price": float(chosen["price"]),
+        "ids": [chosen["id"]],
         "nutritional_value": {
             "calories": float(chosen["calories"]), 
             "fat": float(chosen["fat"]), 

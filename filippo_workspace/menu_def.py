@@ -66,6 +66,7 @@ def make_menu(burger,side,drink,size):
         "side": side,
         "drink": drink,
         "price": round(price, 2),
+        "ids": burger["ids"] + side["ids"] + drink["ids"],
         "nutritional_value": {name: round(value, 1) for name, value in nutrition.items()}
     }
 
