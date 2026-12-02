@@ -1,8 +1,8 @@
 id,category,name,price,calories,fat,sugar,protein,fiber,allergens,quantity
-bun_classic,bun,Classic bun,1.2,250,4.0,5.0,8.0,2.0,gluten,0
+bun_classic,bun,Classic bun,1.2,250,4.0,5.0,8.0,2.0,gluten,1
 bun_sesame,bun,Sesame bun,1.4,270,5.5,5.0,8.5,2.2,gluten;sesame,998
 bun_wholegrain,bun,Wholegrain bun,1.5,240,4.5,3.5,9.0,5.5,gluten,1000
-patty_beef,patty,Beef patty,3.8,330,24.0,0.5,27.0,0.0,none,-1
+patty_beef,patty,Beef patty,3.8,330,24.0,0.5,27.0,0.0,none,100
 patty_beef_premium,patty,Premium beef patty,5.5,350,26.0,0.5,29.0,0.0,none,1000
 patty_chicken,patty,Grilled chicken patty,3.4,230,11.0,0.8,30.0,0.0,none,997
 patty_fish,patty,Breaded cod patty,3.9,260,13.0,1.0,20.0,1.0,fish;gluten;egg,1000

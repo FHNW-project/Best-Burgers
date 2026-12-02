@@ -65,7 +65,11 @@ while True:
 #after the customer has ordered everything they need to confirm if the order is correct
                 print(f"Order for {customer_name}")
                 order_confirmation = filippo_workspace.extradef.order_recap(order)
-
+                if order_confirmation:
+                    not_enough = inventory.missing(order)
+                    if not_enough:
+                        print(f"Sorry, we don't have enough: {', '.join(not_enough)}")
+                        order_confirmation = False
 # >>>> HERE IS THE STUDENT DISCOUNT ==== NEEDS BETTER STUDENT ID RULES!!!           
                 if order_confirmation:
                     discount_rate = pricing.STUDENT_DISCOUNT if filippo_workspace.extradef.ask_yes_no("Are you a student?\n") and input("Student ID:\n").strip() == pricing.STUDENT_ID else 0.0
