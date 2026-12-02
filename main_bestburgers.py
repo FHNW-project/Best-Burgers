@@ -3,7 +3,7 @@ import filippo_workspace
 import cosmin_workspace
 import pricing
 import order_save
-from cosmin_workspace import inventory_work
+from cosmin_workspace import inventory
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
