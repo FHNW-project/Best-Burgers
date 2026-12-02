@@ -89,7 +89,7 @@ def total_vat_final(order, discount_rate=0.0):
 # THIS SETS UP THE FILE: calls the variables from above
 # SAVES THEM IN THE ROWS OF THE .CSV, LOCATED IN ORDERS_FOLDER
 # RETURNS THE ORDER NR AND PATH
-def save_order(customer_name, order, discount_rate=0.0, folder=ORDERS_FOLDER):
+def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS_FOLDER):
     now = datetime.now()
     order_number = create_order_number(now)
     totals = calculate_totals(order, discount_rate)
@@ -127,7 +127,7 @@ def save_order(customer_name, order, discount_rate=0.0, folder=ORDERS_FOLDER):
                 "total": f"{totals['total']:.2f}",
                 "vat_amount": f"{totals['vat_amount']:.2f}",
                 "payment_method": PAYMENT,
-                "rating": "",
+                "rating": rating,
             })
 
     return order_number, file_path

@@ -4,6 +4,7 @@ import cosmin_workspace
 import pricing
 import order_save
 from cosmin_workspace import inventory
+from cosmin_workspace.rating import rating_system
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
@@ -95,9 +96,10 @@ while True:
 
 # HERE THE SAVE_INVOICE BEGINS #
         if order:
+            rating = rating_system()
             inventory.consume(order)
             inventory.save()
-            order_number, file_path = order_save.save_order(customer_name, order)
+            order_number, file_path = order_save.save_order(customer_name, order, rating=rating)
             print(LINE)
             print(SPACE)        
             print(f"Your order number is: {order_number}")    
