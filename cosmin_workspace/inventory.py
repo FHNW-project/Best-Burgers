@@ -1,5 +1,6 @@
 import csv
 from collections import Counter
+import matplotlib.pyplot as plt
 
 registry = {}   # id -> item dictionary (the same objects the menus use)
 files = {}      # filename -> list of rows, used to write the CSV back
@@ -59,3 +60,31 @@ def save():
             writer = csv.DictWriter(file, fieldnames=list(rows[0].keys()))
             writer.writeheader()
             writer.writerows(rows)
+
+#barplots
+def show_inventory_plot():
+    item_rows = list(registry.values())
+    item_names = [row["name"] for row in item_rows]
+    remaining_units = [row["quantity"] for row in item_rows]
+    reference_units = [100] * len(item_rows)
+    positions = list(range(len(item_names)))
+
+    plt.figure(figsize=(12, max(6, len(item_names) * 0.35)))
+    plt.barh(
+        [position - 0.2 for position in positions],
+        reference_units,
+        height=0.4,
+        label="Reference: 100"
+    )
+    plt.barh(
+        [position + 0.2 for position in positions],
+        remaining_units,
+        height=0.4,
+        label="Remaining stock"
+    )
+    plt.yticks(positions, item_names)
+    plt.xlabel("Quantity")
+    plt.title("Remaining stock by item")
+    plt.legend()
+    plt.tight_layout()
+    plt.show()
