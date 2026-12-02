@@ -25,24 +25,22 @@ def admin_menu():
     while "selected" != 8:
         print ("1: Sales overview") # Weekly revenue and total orders
         print ("2: Burger popularity") # Custom vs preset burgers
-        print ("5: Customer satisfaction") # Average weekly rating and comparison with the previous week
-        print ("6: Inventory") # Remaining quantities of ingredients
-        print ("7: Best-selling burgers") # Top 3 most popular preset burgers
-        print ("8: Return to main menu") # Exit admin panel
+        print ("3: Customer satisfaction") # Average weekly rating and comparison with the previous week
+        print ("4: Inventory") # Remaining quantities of ingredients
+        print ("5: Previous orders") # Access to previous orders folder.
+        print ("6: Return to main menu") # Exit admin panel
         selected = input("which menu you want to access? \n")
         if selected == "1":
             sales_overview()
         elif selected == "2":
             burger_popularity()
         elif selected == "3":
-            print ("menu 3")
-        elif selected == "5":
-            print ("menu 5")
-        elif selected == "6":
+            print ("3: Customer satisfaction")
+        elif selected == "4":
             inventory_report()
-        elif selected == "7":
-            print ("menu 7")
-        elif selected == "8":
+        elif selected == "5":
+            previous_orders()
+        elif selected == "6":
             return
         else:
             print ("invalid choice")

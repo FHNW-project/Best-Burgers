@@ -4,6 +4,8 @@ import datetime as dt
 import matplotlib.pyplot as plt
 import operator as op
 import numpy as np
+import os
+import pandas as pd
 
 path =  Path("data/orders")
 
@@ -183,3 +185,16 @@ def burger_popularity():
 
     plt.pie(values, labels=labels, autopct=make_autopct(values))
     plt.show()
+
+
+#definition for viewing previous orders
+def previous_orders():    
+    for one_file in path.glob("*.csv"):
+        order_table = pd.read_csv(one_file, sep=";")
+
+        print(one_file.name)
+        data_show = order_table[["date", "time", "customer", "item_name", "category", "rating"]]
+        print(data_show)
+        order_total = order_table["total"].iloc[0]
+        print(f"Order total: {order_total} CHF")
+        print()
