@@ -98,7 +98,6 @@ while True:
             inventory.consume(order)
             inventory.save()
             order_number, file_path = order_save.save_order(customer_name, order)
-            order_number, file_path = order_save.save_order(customer_name, order)
             print(LINE)
             print(SPACE)        
             print(f"Your order number is: {order_number}")    
@@ -108,6 +107,5 @@ while True:
             print(LINE)
 #admin pannel
     else:
-        customer_name == "admin"
         print("Ciao Admin!")
         cosmin_workspace.admin.admin_login()
