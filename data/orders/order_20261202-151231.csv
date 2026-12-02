@@ -1,0 +1,2 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261202-151231;Best Burgers;1;Self-service;2026-12-02;15:12:31;Filippo;1;Custom burger;burger;;1;10.00;0.026;10.00;Sesame bun, Beef patty, Beef patty, Emmental slice;0.0;10.00;0.00;10.00;0.25;default;
