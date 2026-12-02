@@ -63,28 +63,21 @@ def save():
 
 #barplots
 def show_inventory_plot():
-    item_rows = list(registry.values())
+    item_rows = sorted(registry.values(), key=lambda row: row["quantity"])
     item_names = [row["name"] for row in item_rows]
     remaining_units = [row["quantity"] for row in item_rows]
-    reference_units = [100] * len(item_rows)
     positions = list(range(len(item_names)))
 
-    plt.figure(figsize=(12, max(6, len(item_names) * 0.35)))
-    plt.barh(
-        [position - 0.2 for position in positions],
-        reference_units,
-        height=0.4,
-        label="Reference: 100"
-    )
-    plt.barh(
-        [position + 0.2 for position in positions],
-        remaining_units,
-        height=0.4,
-        label="Remaining stock"
-    )
+    plt.figure(figsize=(12, max(8, len(item_names) * 0.35)))
+    plt.barh(positions, remaining_units, label="Remaining stock")
+    plt.axvline(x=100, color="red", linestyle="--", label="Reference: 100")
     plt.yticks(positions, item_names)
+
+    for position, quantity in zip(positions, remaining_units):
+        plt.text(quantity + 5, position, str(quantity), va="center")
+
     plt.xlabel("Quantity")
     plt.title("Remaining stock by item")
     plt.legend()
-    plt.tight_layout()
+    plt.subplots_adjust(left=0.28)
     plt.show()
