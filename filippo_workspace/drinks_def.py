@@ -38,7 +38,7 @@ def drinks_function(price_factor = 1.0, nutrition_factor = 1.0):
         real_price = item["price"]*price_factor
         real_calories = item["calories"]*nutrition_factor
         status = "" if item["quantity"] > 0 else " - SOLD OUT"
-        print (f"{number}. {item["name"]} - CHF {real_price:,.2f} - {real_calories} Kcal - Allergens: {item["allergens"]} - {status}")
+        print (f"{number}. {item["name"]} - CHF {real_price:,.2f} - {real_calories} Kcal - Allergens: {item["allergens"]} {status}")
     #choice of the desired drinks
     print("")
     drinks_choice= input(f"Enter the number of the desired Drink:\n").strip()

@@ -66,7 +66,7 @@ def presetburger_function():
         ids = burger["ingredient_ids"]
         names = ", ".join(ingredients_by_id[i]["name"] for i in ids)
         allergens = ", ".join(presetburger_allergens(ids)) or "none"
-        print(f"{number}. {burger['name']} - CHF {burger['price']:.2f} - {status}")
+        print(f"{number}. {burger['name']} - CHF {burger['price']:.2f} {status}")
         print(f"  Ingredients: {names}")
         print(f"  Allergens: {allergens}")
         print("")

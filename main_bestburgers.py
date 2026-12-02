@@ -70,7 +70,6 @@ while True:
                 if order_confirmation:
                     discount_rate = pricing.STUDENT_DISCOUNT if filippo_workspace.extradef.ask_yes_no("Are you a student?\n") and input("Student ID:\n").strip() == pricing.STUDENT_ID else 0.0
                     totals = order_save.total_vat_final(order, discount_rate)
-
                 
 #if order is not confirmed they can choose between starting a new order, or quit the program
                 if not order_confirmation:
@@ -87,7 +86,6 @@ while True:
 
             # HERE WE MUST CONTINUE THE PROGRAM > WHEN NO > THIS IS YOUR ORDER TOTAL > PAY? DISCOUNT? CANCEL?
             # AND AFTER PAYMENT > LEAVE A REVIEW FROM 1 TO 5 !!!.
-
         else:
             print(f"See you the next time {customer_name}.\n{LINE}\n")
 

@@ -67,7 +67,7 @@ def customburger_function():
     print("Which bun do you want?")
     for number, item in buns.items():
         status = "" if item["quantity"] > 0 else " - SOLD OUT"
-        print (f"\n{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']} - {status}")
+        print (f"\n{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']} {status}")
     #choice of the buns
     print ("")
     bun_choice = input(f"Enter the number of your desired Bun:\n").strip()
@@ -87,7 +87,7 @@ def customburger_function():
     while patty_question: #mean while the question is True entere in the while circle
         for number, item in patties.items():
             status = "" if item["quantity"] > 0 else " - SOLD OUT"
-            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} - {status}")
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} {status}")
     #choice of the patties
         patty_choice = input(f"\nEnter the number of the desired Patty:\n").strip()
         while patty_choice not in patties or patties[patty_choice]["quantity"] <= 0:
@@ -107,7 +107,7 @@ def customburger_function():
     while cheese_question:
         for number, item in cheeses.items():
             status = "" if item["quantity"] > 0 else " - SOLD OUT"
-            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} - {status}")
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} {status}")
     #choice of the cheese
         cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
         while cheese_choice not in cheeses or cheeses[cheese_choice]["quantity"] <= 0:
@@ -127,7 +127,7 @@ def customburger_function():
     while vegetable_question:
         for number, item in vegetables.items():
             status = "" if item["quantity"] > 0 else " - SOLD OUT"
-            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} - {status}")
+            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} {status}")
     #choice of the vegetables
         vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
         while vegetable_choice not in vegetables or vegetables[vegetable_choice]["quantity"] <= 0:
