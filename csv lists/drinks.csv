@@ -1,5 +1,5 @@
 id,name,price,calories,fat,sugar,protein,fiber,allergens,quantity
-drink_water_still,Still water,2.5,0,0.0,0.0,0.0,0.0,none,1000
+drink_water_still,Still water,2.5,0,0.0,0.0,0.0,0.0,none,999
 drink_water_sparkling,Sparkling water,2.5,0,0.0,0.0,0.0,0.0,none,1000
 drink_cola,Cola,3.5,210,0.0,53.0,0.0,0.0,none,999
 drink_cola_zero,Cola Zero,3.5,1,0.0,0.0,0.0,0.0,none,1000

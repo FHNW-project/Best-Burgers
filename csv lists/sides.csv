@@ -1,5 +1,5 @@
 id,name,price,calories,fat,sugar,protein,fiber,allergens,quantity
-side_fries,Fries,3.5,310,15.0,0.4,3.8,3.5,none,998
+side_fries,Fries,3.5,310,15.0,0.4,3.8,3.5,none,997
 side_sweet_potato_fries,Sweet potato fries,4.2,340,16.0,8.0,3.2,5.5,none,1000
 side_onion_rings,Onion rings,4.5,410,21.0,5.0,5.5,3.0,gluten;milk,1000
 side_chicken_nuggets,Chicken nuggets,5.5,390,22.0,1.0,22.0,1.5,gluten;egg,1000
