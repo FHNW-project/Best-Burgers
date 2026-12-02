@@ -66,12 +66,13 @@ def customburger_function():
     #print buns list 
     print("Which bun do you want?")
     for number, item in buns.items():
-        print (f"\n{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']}")
+        status = "" if item["quantity"] > 0 else " - SOLD OUT"
+        print (f"\n{number}. {item['name']} - CHF {item['price']:.2f} - {item['calories']} Kcal - Allergens: {item['allergens']} - {status}")
     #choice of the buns
     print ("")
     bun_choice = input(f"Enter the number of your desired Bun:\n").strip()
-    while bun_choice not in buns:
-        print("Invalid choice, please be aware that only digits are accepted.")
+    while bun_choice not in buns or buns[bun_choice]["quantity"] <= 0:
+        print("Invalid choice or sold out, please choose another one.")
         bun_choice = input("Enter the number of your desired Bun: ").strip()
         print("")
     #adding the selected bun to the ingredient list
@@ -85,11 +86,12 @@ def customburger_function():
     # if yes print list of the patties
     while patty_question: #mean while the question is True entere in the while circle
         for number, item in patties.items():
-            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
+            status = "" if item["quantity"] > 0 else " - SOLD OUT"
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} - {status}")
     #choice of the patties
         patty_choice = input(f"\nEnter the number of the desired Patty:\n").strip()
-        while patty_choice not in patties:
-            print("Invalid choice, please be aware that only digits are accepted.")
+        while patty_choice not in patties or patties[patty_choice]["quantity"] <= 0:
+            print("Invalid choice or sold out, please choose another one.")
             patty_choice = input(f"Enter the number of the desired patty:\n").strip()
     #adding the selected patty to the ingredient list
         customburger_ingredients.append(patties[patty_choice]["name"])
@@ -104,11 +106,12 @@ def customburger_function():
     print("")
     while cheese_question:
         for number, item in cheeses.items():
-            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
+            status = "" if item["quantity"] > 0 else " - SOLD OUT"
+            print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} - {status}")
     #choice of the cheese
         cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
-        while cheese_choice not in cheeses:
-            print ("Invalid choice, please be aware that only digits are accepted.")
+        while cheese_choice not in cheeses or cheeses[cheese_choice]["quantity"] <= 0:
+            print("Invalid choice or sold out, please choose another one.")
             cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
     #adding the selected cheese to the ingredient list
         customburger_ingredients.append(cheeses[cheese_choice]["name"])
@@ -123,11 +126,12 @@ def customburger_function():
     print("")
     while vegetable_question:
         for number, item in vegetables.items():
-            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]}")
+            status = "" if item["quantity"] > 0 else " - SOLD OUT"
+            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} - {status}")
     #choice of the vegetables
         vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
-        while vegetable_choice not in vegetables:
-            print("Invalid choice, please be aware that only digits are accepted.")
+        while vegetable_choice not in vegetables or vegetables[vegetable_choice]["quantity"] <= 0:
+            print("Invalid choice or sold out, please choose another one.")
             vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
         #adding the selected vegetables to the ingredient list
         customburger_ingredients.append(vegetables[vegetable_choice]["name"])
@@ -141,11 +145,12 @@ def customburger_function():
     #print list of available sauces
     while sauce_question:
         for number, item in sauces.items():
-            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]}")
+            status = "" if item["quantity"] > 0 else " - SOLD OUT"
+            print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} {status}")
     #choice of the sauce
         sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
-        while sauce_choice not in sauces:
-            print("Invalid choice, please be aware that only digits are accepted.")
+        while sauce_choice not in sauces or sauces[sauce_choice]["quantity"] <= 0:
+            print("Invalid choice or sold out, please choose another one.")
             sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
         #adding the selected sauce to the ingredient list
         customburger_ingredients.append(sauces[sauce_choice]["name"])
