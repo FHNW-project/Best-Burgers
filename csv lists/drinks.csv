@@ -1,8 +1,8 @@
 id,name,price,calories,fat,sugar,protein,fiber,allergens,quantity
 drink_water_still,Still water,2.5,0,0.0,0.0,0.0,0.0,none,1000
 drink_water_sparkling,Sparkling water,2.5,0,0.0,0.0,0.0,0.0,none,1000
-drink_cola,Cola,3.5,210,0.0,53.0,0.0,0.0,none,999
-drink_cola_zero,Cola Zero,3.5,1,0.0,0.0,0.0,0.0,none,1000
+drink_cola,Cola,3.5,210,0.0,53.0,0.0,0.0,none,998
+drink_cola_zero,Cola Zero,3.5,1,0.0,0.0,0.0,0.0,none,999
 drink_lemonade,Lemonade,3.5,190,0.0,47.0,0.0,0.0,none,1000
 drink_iced_tea,Iced tea,3.5,140,0.0,34.0,0.0,0.0,none,1000
 drink_orange_juice,Orange juice,4.0,135,0.3,27.0,2.0,0.6,none,1000
