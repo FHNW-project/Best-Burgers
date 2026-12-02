@@ -1,10 +1,4 @@
-import sys
-from pathlib import Path
 import filippo_workspace
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
-
 
 def onlyside_function():
     size = filippo_workspace.menu_def.choose_size()

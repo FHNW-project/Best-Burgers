@@ -1,14 +1,9 @@
-import sys
 import csv
-from pathlib import Path
 from cosmin_workspace import inventory
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
 ##### USER INTERFACE ELEMENTS #####
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 
 #formatting the line of the drinks and append it to drinks
 def load_drinks(filename="csv lists/drinks.csv"):

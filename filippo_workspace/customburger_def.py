@@ -1,6 +1,4 @@
-import sys
 import csv
-from pathlib import Path
 from . import extradef
 from cosmin_workspace.nutritional_calc import nutritional_calculator
 import pricing
@@ -10,8 +8,6 @@ question = extradef.ask_yes_no
 nextstep = "Let's go to the next step!"
 LINE = "="*50
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 
 #load ingredients from Csv file
 def load_ingredients(filename="csv lists/ingredients.csv"):

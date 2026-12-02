@@ -1,12 +1,8 @@
-import sys
 import csv
-from pathlib import Path
 from cosmin_workspace import inventory
 
 LINE = "="*50
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 
 def load_sides(filename="csv lists/sides.csv"):
     sides = []

@@ -1,14 +1,9 @@
-import sys
 import csv
-from pathlib import Path
 from cosmin_workspace import inventory
 from cosmin_workspace.nutritional_calc import nutritional_calculator
 from .customburger_def import ingredients, ingredients_by_id
 
 LINE = "="*50
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 
 # convert the presetburger.csv in a dictionary
 def load_preset(filename="csv lists/preset_burgers.csv"):

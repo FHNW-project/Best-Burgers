@@ -1,10 +1,6 @@
-import sys
 import csv
-from pathlib import Path
 import filippo_workspace
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 LINE = "="*50
 
 def nutrition_text(nutrition):

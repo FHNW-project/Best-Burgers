@@ -1,9 +1,5 @@
-import sys
-from pathlib import Path
 import filippo_workspace
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-sys.path.append(str(BASE_DIR))
 LINE = "="*50
 
 ordering_menu = {
