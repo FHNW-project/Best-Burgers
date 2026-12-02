@@ -1,4 +1,5 @@
 import filippo_workspace
+from cosmin_workspace import inventory
 
 LINE = "="*50
 
@@ -18,6 +19,18 @@ def ask_yes_no(question):
         answer= input(question).strip().lower()
     return answer in ("yes", "ye", "y", "1")
 
+def order_allergens(order):
+    found = []
+    for item in order:
+        for item_id in item["ids"]:
+            allergens = inventory.registry[item_id]["allergens"].split(";")
+            for allergen in allergens:
+                if allergen != "none" and allergen not in found:
+                    found.append(allergen)
+    if not found:
+        return "none"
+    return ", ".join(found) 
+
 def order_recap(order):
     for number, item in enumerate(order, start=1):
      if item["type"] == "menu":
@@ -33,6 +46,7 @@ def order_recap(order):
     total = sum(item["price"] for item in order)
     total_nutrition = filippo_workspace.menu_def.add_nutrition(*[item["nutritional_value"] for item in order])
     print(f"Total nutrition: {filippo_workspace.menu_def.nutrition_text(total_nutrition)}")
+    print(f"Allergens: {order_allergens(order)}")
     print(f"Total: CHF {total:.2f}")
     order_confirmation = ask_yes_no(f"\nDo you confirm your order?\n")
     print(f"\n{LINE}\n")
