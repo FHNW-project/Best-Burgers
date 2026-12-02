@@ -3,6 +3,7 @@ import filippo_workspace
 import cosmin_workspace
 import pricing
 import order_save
+from cosmin_workspace import inventory
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
@@ -92,6 +93,9 @@ while True:
 
 # HERE THE SAVE_INVOICE BEGINS #
         if order:
+            inventory.consume(order)
+            inventory.save()
+            order_number, file_path = order_save.save_order(customer_name, order)
             order_number, file_path = order_save.save_order(customer_name, order)
             print(LINE)
             print(SPACE)        

@@ -1,0 +1,3 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261202-132439;Best Burgers;1;Self-service;2026-12-02;13:24:39;Filippo;1;Menu: Chicken Burger + Fries + Cola;menu;Large;1;14.45;0.026;14.45;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;21.25;0.00;21.25;0.54;default;
+order_20261202-132439;Best Burgers;1;Self-service;2026-12-02;13:24:39;Filippo;2;Custom burger;burger;;1;6.80;0.026;6.80;Sesame bun, Grilled chicken patty, Vegan cheese slice, Pickles, Mustard;0.0;21.25;0.00;21.25;0.54;default;

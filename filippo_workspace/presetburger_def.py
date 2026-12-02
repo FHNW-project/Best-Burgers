@@ -1,6 +1,7 @@
 import sys
 import csv
 from pathlib import Path
+from cosmin_workspace import inventory
 
 nextstep = "Then let's go to the next step!"
 burgercomplete = "Perfect, you have finished your Dream's Burger. This are the ingredients that you choose:"
@@ -18,11 +19,14 @@ def load_ingredients(filename="csv lists/ingredients.csv"):
         for row in csv.DictReader(f):
             row["price"] = float(row["price"])
             row["calories"]=int(row["calories"])
+            row["quantity"] = int(row["quantity"])
             ingredients.append(row)
     return ingredients
 
 #connecting the ingredient by the id to the ingredient name
 ingredients = load_ingredients()
+inventory.register("csv lists/ingredients.csv", ingredients)
+
 ingredients_by_id = {i["id"]: i for i in ingredients}
 
 # convert the presetburger.csv in a dictionary
@@ -57,18 +61,20 @@ def presetburger_function():
     print("")
     #showing the list of the available Preset
     for number, burger in preset_menu.items():
+        out = inventory.sold_out(burger["ingredient_ids"])
+        status = f" - SOLD OUT ({', '.join(out)})" if out else ""
         ids = burger["ingredient_ids"]
         names = ", ".join(ingredients_by_id[i]["name"] for i in ids)
         allergens = ", ".join(presetburger_allergens(ids)) or "none"
-        print(f"{number}. {burger['name']} - CHF {burger['price']:.2f}")
+        print(f"{number}. {burger['name']} - CHF {burger['price']:.2f} - {status}")
         print(f"  Ingredients: {names}")
         print(f"  Allergens: {allergens}")
         print("")
     
     #customer choose the preset burger
     presetburger_choice = input(f"Enter the number of the desired Burger:\n").strip()
-    while presetburger_choice not in preset_menu:
-        print("Invalid choice, please be aware that only digits are accepted.")
+    while presetburger_choice not in preset_menu or inventory.sold_out(preset_menu[presetburger_choice]["ingredient_ids"]):
+        print("Invalid choice or sold out, please choose another one.")
         presetburger_choice = input(f"Enter the number of the desired Burger:\n").strip()
     chosen = preset_menu[presetburger_choice]
     chosencalories = nutritional_calculator(chosen["ingredient_ids"])
@@ -82,6 +88,7 @@ def presetburger_function():
         "name": chosen["name"],
         "price": chosen["price"],
         "ingredients": [ingredients_by_id[i]["name"] for i in chosen["ingredient_ids"]],
+        "ids": chosen["ingredient_ids"],
         "nutritional_value": chosencalories
     }
     #printing the name of the preset burger that the customer choose
