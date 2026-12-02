@@ -38,7 +38,7 @@ Best Burger solves the problem of frustrated customers and employees in a Take-A
 - As a customer, I want to order a Preset burger to have a faster meal and try the chef's ideas. 
 
 **Acceptance criteria:**
-- The list of Preset Burger (with price and calories) will be displayed when the customer selects option 2 ("Choose a preset Burger") in the main menu.
+- The list of Preset Burger will be displayed when the customer selects option 2 ("Choose a preset Burger") in the main menu.
 - The customer will have to press the number of the corresponding Preset Burger (Ex: "Press 2 for Swiss Burger")
 - After the choice of the Preset burger the customer will have the possibility to see a recap with the nutritional value, prices and the product that he choose.
 ---
@@ -47,12 +47,12 @@ Best Burger solves the problem of frustrated customers and employees in a Take-A
 
 **Acceptance criteria:**
 - After the choice of Custom or Preset burger the customer need to choose if they want to make a menu or not.
-- If the Customer choose "yes" the list of available Sides/Extra (with price and calories) will be shown to them.
+- If the Customer choose "yes" the list of available Sides (with price and calories) will be shown to them.
 - The customer need to "Press the corresponding number" to indicate which Sides they want and it will be added to their Menu.
-- After they choise of the sides they need to say if they want also a drink or not. 
-- If they answer yes the list of available drink (with price and calories) will be shown to them.
+- After they choice of the side they need to choose the drink. 
+- The list of available drink (with price and calories) will be shown to them.
 - The customer need to press the corresponding number to choose a drink and it will be added to their Menu plan.
-- In any case they can also say no to the Menu and just choose only a Sides or a Drink.
+- In any case they can also say no to the Menu and subsequently add only a Sides or a Drink.
 - At the end of the selection for every situation there will be a Recap with all the products that the customer have choose, the price and the nutritional value.
 ---
 #### US-4: Customer rating @Andrei Parnia
