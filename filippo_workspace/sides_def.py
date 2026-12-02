@@ -40,7 +40,7 @@ def side_function(price_factor = 1.0, nutrition_factor = 1.0):
     #choise of the desired Side
     print("")
     side_choice = input(f"Enter the number of the desired Side:\n").strip().lower()
-    while side_choice not in sides_menu:
+    while side_choice not in sides_menu or sides_menu[side_choice]["quantity"] <= 0:
         print("")
         print("Invalid choice, be aware that only digits can be entered.")
         side_choice = input(f"Enter the number of the desired Side:\n").strip().lower()

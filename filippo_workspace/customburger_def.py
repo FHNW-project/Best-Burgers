@@ -90,7 +90,7 @@ def customburger_function():
             print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} {status}")
     #choice of the patties
         patty_choice = input(f"\nEnter the number of the desired Patty:\n").strip()
-        while patty_choice not in patties or patties[patty_choice]["quantity"] <= 0:
+        while patty_choice not in patties or patties[patty_choice]["quantity"] - ingredients_ids.count(patties[patty_choice]["id"]) <= 0:
             print("Invalid choice or sold out, please choose another one.")
             patty_choice = input(f"Enter the number of the desired patty:\n").strip()
     #adding the selected patty to the ingredient list
@@ -110,7 +110,7 @@ def customburger_function():
             print (f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} {status}")
     #choice of the cheese
         cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
-        while cheese_choice not in cheeses or cheeses[cheese_choice]["quantity"] <= 0:
+        while cheese_choice not in cheeses or cheeses[cheese_choice]["quantity"] - ingredients_ids.count(cheeses[cheese_choice]["id"]) <= 0:
             print("Invalid choice or sold out, please choose another one.")
             cheese_choice = input(f"\nEnter the number of the desired type of Cheese:\n").strip()
     #adding the selected cheese to the ingredient list
@@ -130,7 +130,7 @@ def customburger_function():
             print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal -  Allergens: {item["allergens"]} {status}")
     #choice of the vegetables
         vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
-        while vegetable_choice not in vegetables or vegetables[vegetable_choice]["quantity"] <= 0:
+        while vegetable_choice not in vegetables or vegetables[vegetable_choice]["quantity"] - ingredients_ids.count(vegetables[vegetable_choice]["id"]) <= 0:
             print("Invalid choice or sold out, please choose another one.")
             vegetable_choice = input(f"\nEnter the number of the desired vegetables:\n").strip().lower()
         #adding the selected vegetables to the ingredient list
@@ -149,7 +149,7 @@ def customburger_function():
             print(f"\n{number}. {item["name"]} - CHF {item["price"]:.2f} - {item["calories"]} Kcal - Allergens: {item["allergens"]} {status}")
     #choice of the sauce
         sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
-        while sauce_choice not in sauces or sauces[sauce_choice]["quantity"] <= 0:
+        while sauce_choice not in sauces or sauces[sauce_choice]["quantity"] - ingredients_ids.count(sauces[sauce_choice]["id"]) <= 0:
             print("Invalid choice or sold out, please choose another one.")
             sauce_choice = input(f"\nEnter the number of the desired sauce:\n").strip().lower()
         #adding the selected sauce to the ingredient list
@@ -171,5 +171,3 @@ def customburger_function():
     }
 #---------------------------
 # End of the definition for custom made burger
-
-                    
