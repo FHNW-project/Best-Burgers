@@ -34,7 +34,7 @@ def admin_menu():
         elif selected == "2":
             burger_popularity()
         elif selected == "3":
-            print ("3: Customer satisfaction")
+            rating_overview()
         elif selected == "4":
             show_inventory_plot()
         elif selected == "5":
