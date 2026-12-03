@@ -42,7 +42,7 @@ def side_function(price_factor = 1.0, nutrition_factor = 1.0):
         side_choice = input(f"Enter the number of the desired Side:\n").strip().lower()
     chosen = sides_menu[side_choice]
     print(f"\n{LINE}")
-    print(f"Perfect, you choose {chosen["name"]}.")
+    print(f"Perfect, you chose {chosen["name"]}.")
     print(f"{LINE}\n")
     return{
         "type": "Side",

@@ -1,7 +1,7 @@
 import csv
 from cosmin_workspace import inventory
 from cosmin_workspace.nutritional_calc import nutritional_calculator
-from .customburger_def import ingredients, ingredients_by_id
+from .customburger_def import ingredients_by_id
 
 LINE = "="*50
 
@@ -57,7 +57,7 @@ def presetburger_function():
     #rounding the calories to value 1
     chosencalories = {name: round(value, 1) for name, value in chosencalories.items()}
     print(f"\n{LINE}")
-    print (f"Wonderful, you choose: {preset_menu[presetburger_choice]['name']}")
+    print (f"Wonderful, you chose: {preset_menu[presetburger_choice]['name']}")
     print(f"{chosencalories['calories']:.0f} Kcal - Fat: {chosencalories['fat']:.1f} - Sugar: {chosencalories['sugar']:.1f} - Protein: {chosencalories['protein']:.1f} - Fiber {chosencalories['fiber']:.1f}")
     return{
         "type": "burger",
@@ -67,5 +67,4 @@ def presetburger_function():
         "ids": chosen["ingredient_ids"],
         "nutritional_value": chosencalories
     }
-    #printing the name of the preset burger that the customer choose
     
