@@ -15,6 +15,7 @@ def load_sizes(filename="csv lists/sizes.csv"):
         for row in csv.DictReader(f):
             row["nutrition_factor"] = float(row["nutrition_factor"])
             row["price_factor"]= float(row["price_factor"])
+            row["menu_discount"]= float(row["menu_discount"])
             sizes.append(row)
     return sizes
 #creation of the dictionary for sizes
@@ -47,7 +48,9 @@ def add_nutrition(*nutritions):
     return total
 
 def make_menu(burger,side,drink,size):
-    price = burger["price"]+(side["price"]+drink["price"])*size["price_factor"]
+    full_price = burger["price"]+(side["price"]+drink["price"])*size["price_factor"]
+    price = full_price * (1 - size["menu_discount"])
+    print(f"Menu discount: -{full_price - price:.2f} CHF")
 
     nutrition = add_nutrition(
         burger["nutritional_value"],
