@@ -1,0 +1,9 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;1;Sweet potato fries (Small);side;Small;3.57;0.026;;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;2;Classic Beef Burger;burger;;7.90;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;3;Chicken nuggets (Small);side;Small;4.67;0.026;;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;4;Lemonade (Small);drink;Small;2.98;0.026;;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;5;Menu: Vegetarian Burger + Coleslaw + Cola;menu;Small;13.00;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;6;Iced tea (Small);drink;Small;2.98;0.026;;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;7;Custom burger;burger;;13.50;0.026;Classic bun, Premium beef patty, Breaded cod patty, Cheddar slice, Rocket salad, Caramelized onion, Tartare sauce;0.15;65.70;9.86;55.84;1.42;default;1
+order_20261118-210926;Best Burgers;1;Self-service;2026-11-18;21:09:26;Jonas;8;Menu: Chicken Burger + Mozzarella sticks + Vanilla milkshake;menu;Medium;17.10;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.15;65.70;9.86;55.84;1.42;default;1

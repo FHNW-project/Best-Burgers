@@ -1,0 +1,7 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;1;Menu: Custom burger + Mozzarella sticks + Vanilla milkshake;menu;Small;19.70;0.026;Classic bun, Premium beef patty, Emmental slice, Vegan cheese slice, Cucumber slices, Cucumber slices, Cucumber slices, Rocket salad;0.15;45.25;6.79;38.46;0.97;default;5
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;2;Garlic dip (Small);side;Small;0.77;0.026;;0.15;45.25;6.79;38.46;0.97;default;5
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;3;Iced tea (Small);drink;Small;2.98;0.026;;0.15;45.25;6.79;38.46;0.97;default;5
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;4;Sparkling water (Large);drink;Large;2.88;0.026;;0.15;45.25;6.79;38.46;0.97;default;5
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;5;Menu: Vegan Burger + Mayonnaise dip + Orange juice;menu;Large;13.42;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.15;45.25;6.79;38.46;0.97;default;5
+order_20261127-213116;Best Burgers;1;Self-service;2026-11-27;21:31:16;Nico;6;Vanilla milkshake (Medium);drink;Medium;5.50;0.026;;0.15;45.25;6.79;38.46;0.97;default;5

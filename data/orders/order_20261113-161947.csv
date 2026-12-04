@@ -1,0 +1,12 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;1;Coleslaw (Small);side;Small;2.72;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;2;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;3;Beer (Large);drink;Large;5.17;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;4;Still water (Medium);drink;Medium;2.50;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;5;Mayonnaise dip (Large);side;Large;0.92;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;6;Mozzarella sticks (Medium);side;Medium;5.20;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;7;Menu: Custom burger + Onion rings + Coffee;menu;Medium;21.90;0.026;Classic bun, Pork patty, Premium beef patty, Vegan cheese slice, Emmental slice, Pickles, Onion in brine, Rocket salad, Tomato slices;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;8;Mayonnaise dip (Small);side;Small;0.68;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;9;Beer (Medium);drink;Medium;4.50;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;10;Cola Zero (Large);drink;Large;4.02;0.026;;0.0;57.83;0.00;57.83;1.47;default;4
+order_20261113-161947;Best Burgers;1;Self-service;2026-11-13;16:19:47;David;11;Lemonade (Large);drink;Large;4.02;0.026;;0.0;57.83;0.00;57.83;1.47;default;4

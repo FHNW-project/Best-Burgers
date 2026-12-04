@@ -1,0 +1,6 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261126-180443;Best Burgers;1;Self-service;2026-11-26;18:04:43;Sara;1;Chicken nuggets (Small);side;Small;4.67;0.026;;0.0;28.94;0.00;28.94;0.73;default;3
+order_20261126-180443;Best Burgers;1;Self-service;2026-11-26;18:04:43;Sara;2;Menu: Classic Beef Burger + Side salad + Apple juice;menu;Medium;15.70;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.0;28.94;0.00;28.94;0.73;default;3
+order_20261126-180443;Best Burgers;1;Self-service;2026-11-26;18:04:43;Sara;3;Iced tea (Small);drink;Small;2.98;0.026;;0.0;28.94;0.00;28.94;0.73;default;3
+order_20261126-180443;Best Burgers;1;Self-service;2026-11-26;18:04:43;Sara;4;Vanilla milkshake (Small);drink;Small;4.67;0.026;;0.0;28.94;0.00;28.94;0.73;default;3
+order_20261126-180443;Best Burgers;1;Self-service;2026-11-26;18:04:43;Sara;5;BBQ dip (Large);side;Large;0.92;0.026;;0.0;28.94;0.00;28.94;0.73;default;3

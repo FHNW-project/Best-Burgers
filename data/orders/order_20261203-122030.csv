@@ -1,0 +1,6 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261203-122030;Best Burgers;1;Self-service;2026-12-03;12:20:30;Julia;1;Ketchup dip (Medium);side;Medium;0.80;0.026;;0.0;27.35;0.00;27.35;0.69;default;3
+order_20261203-122030;Best Burgers;1;Self-service;2026-12-03;12:20:30;Julia;2;Vegetarian Burger;burger;;7.30;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.0;27.35;0.00;27.35;0.69;default;3
+order_20261203-122030;Best Burgers;1;Self-service;2026-12-03;12:20:30;Julia;3;Mozzarella sticks (Small);side;Small;4.42;0.026;;0.0;27.35;0.00;27.35;0.69;default;3
+order_20261203-122030;Best Burgers;1;Self-service;2026-12-03;12:20:30;Julia;4;Custom burger;burger;;10.00;0.026;Classic bun, Premium beef patty, Vegan cheese slice, Cucumber slices, Caramelized onion, Mustard, Tartare sauce;0.0;27.35;0.00;27.35;0.69;default;3
+order_20261203-122030;Best Burgers;1;Self-service;2026-12-03;12:20:30;Julia;5;Sweet potato fries (Large);side;Large;4.83;0.026;;0.0;27.35;0.00;27.35;0.69;default;3

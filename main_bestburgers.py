@@ -74,7 +74,7 @@ while True:
 # >>>> HERE IS THE STUDENT DISCOUNT ==== NEEDS BETTER STUDENT ID RULES!!!           
                 if order_confirmation:
                     discount_rate = pricing.STUDENT_DISCOUNT if filippo_workspace.extradef.ask_yes_no("Are you a student?\n") and input("Student ID:\n").strip() == pricing.STUDENT_ID else 0.0
-                    totals = order_save.total_vat_final(order, discount_rate)
+                    order_save.total_vat_final(order, discount_rate)
                 
 #if order is not confirmed they can choose between starting a new order, or quit the program
                 if not order_confirmation:
@@ -99,7 +99,7 @@ while True:
             rating = rating_system()
             inventory.consume(order)
             inventory.save()
-            order_number, file_path = order_save.save_order(customer_name, order, rating=rating)
+            order_number, file_path = order_save.save_order(customer_name, order, discount_rate=discount_rate, rating=rating)
             print(LINE)
             print(SPACE)        
             print(f"Your order number is: {order_number}")    

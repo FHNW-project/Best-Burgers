@@ -1,0 +1,7 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;1;Onion rings (Small);side;Small;3.82;0.026;;0.0;30.06;0.00;30.06;0.76;default;4
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;2;Menu: Fish Burger + Garlic dip + Still water;menu;Small;9.09;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;30.06;0.00;30.06;0.76;default;4
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;3;Cola (Medium);drink;Medium;3.50;0.026;;0.0;30.06;0.00;30.06;0.76;default;4
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;4;Side salad (Small);side;Small;3.23;0.026;;0.0;30.06;0.00;30.06;0.76;default;4
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;5;Ketchup dip (Large);side;Large;0.92;0.026;;0.0;30.06;0.00;30.06;0.76;default;4
+order_20261113-114902;Best Burgers;1;Self-service;2026-11-13;11:49:02;Matteo;6;Premium Beef Burger;burger;;9.50;0.026;Sesame bun, Premium beef patty, Emmental slice, Rocket salad, Tomato slices, Caramelized onion, Burger sauce;0.0;30.06;0.00;30.06;0.76;default;4

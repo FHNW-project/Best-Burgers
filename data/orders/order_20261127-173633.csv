@@ -1,0 +1,8 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;1;Menu: Custom burger + Coleslaw + Apple juice;menu;Medium;15.20;0.026;Sesame bun, Breaded cod patty, Cheddar slice, Emmental slice, Raw onion, Lettuce;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;2;Coleslaw (Small);side;Small;2.72;0.026;;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;3;Menu: Classic Beef Burger + BBQ dip + Coffee;menu;Small;11.13;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;4;Mozzarella sticks (Large);side;Large;5.98;0.026;;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;5;Side salad (Small);side;Small;3.23;0.026;;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;6;Menu: Vegetarian Burger + Chicken nuggets + Coffee;menu;Medium;15.80;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.15;57.88;8.68;49.20;1.25;default;5
+order_20261127-173633;Best Burgers;1;Self-service;2026-11-27;17:36:33;Laura;7;Beer (Small);drink;Small;3.82;0.026;;0.15;57.88;8.68;49.20;1.25;default;5

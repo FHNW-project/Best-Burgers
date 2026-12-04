@@ -1,0 +1,12 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;1;Menu: Chicken Burger + Side salad + Iced tea;menu;Small;12.61;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;2;Iced tea (Large);drink;Large;4.02;0.026;;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;3;Ketchup dip (Small);side;Small;0.68;0.026;;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;4;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;5;Menu: Custom burger + Side salad + Beer;menu;Large;18.34;0.026;Sesame bun, Premium beef patty, Cheddar slice, Onion in brine, Onion in brine;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;6;Side salad (Large);side;Large;4.37;0.026;;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;7;Menu: Vegan Burger + Mozzarella sticks + Cola;menu;Medium;16.60;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;8;Still water (Large);drink;Large;2.88;0.026;;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;9;Fries (Small);side;Small;2.98;0.026;;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;10;Vegan Burger;burger;;7.90;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.0;91.48;0.00;91.48;2.32;default;5
+order_20261124-133244;Best Burgers;1;Self-service;2026-11-24;13:32:44;Felix;11;Menu: Chicken Burger + Onion rings + Apple juice;menu;Medium;14.90;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;91.48;0.00;91.48;2.32;default;5

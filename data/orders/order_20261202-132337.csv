@@ -1,3 +1,0 @@
-order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
-order_20261202-132337;Best Burgers;1;Self-service;2026-12-02;13:23:37;Andu;1;Fish Burger;burger;;1;6.20;0.026;6.20;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;11.37;0.00;11.37;0.29;default;
-order_20261202-132337;Best Burgers;1;Self-service;2026-12-02;13:23:37;Andu;2;Beer (Large);drink;Large;1;5.17;0.026;5.17;;0.0;11.37;0.00;11.37;0.29;default;

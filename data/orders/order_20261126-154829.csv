@@ -1,0 +1,7 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;1;Fries (Small);side;Small;2.98;0.026;;0.0;36.84;0.00;36.84;0.93;default;4
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;2;Still water (Medium);drink;Medium;2.50;0.026;;0.0;36.84;0.00;36.84;0.93;default;4
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;3;Onion rings (Large);side;Large;5.17;0.026;;0.0;36.84;0.00;36.84;0.93;default;4
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;4;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;36.84;0.00;36.84;0.93;default;4
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;5;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;36.84;0.00;36.84;0.93;default;4
+order_20261126-154829;Best Burgers;1;Self-service;2026-11-26;15:48:29;Noah;6;Menu: Chicken Burger + Mozzarella sticks + Iced tea;menu;Small;13.79;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;36.84;0.00;36.84;0.93;default;4

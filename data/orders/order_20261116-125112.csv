@@ -1,0 +1,8 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;1;Iced tea (Medium);drink;Medium;3.50;0.026;;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;2;Cola Zero (Large);drink;Large;4.02;0.026;;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;3;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;4;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;5;Classic Beef Burger;burger;;7.90;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;6;Fries (Large);side;Large;4.02;0.026;;0.0;48.25;0.00;48.25;1.22;default;2
+order_20261116-125112;Best Burgers;1;Self-service;2026-11-16;12:51:12;Marco;7;Menu: Chicken Burger + Sweet potato fries + Beer;menu;Large;16.41;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;48.25;0.00;48.25;1.22;default;2

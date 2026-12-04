@@ -1,4 +1,0 @@
-order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
-order_20261129-103647;Best Burgers;1;Self-service;2026-11-29;10:36:47;Filippo;1;Menu: Chicken Burger + Chicken nuggets + Apple juice;menu;Large;1;17.32;0.026;17.32;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;30.60;0.00;30.60;0.78;default;
-order_20261129-103647;Best Burgers;1;Self-service;2026-11-29;10:36:47;Filippo;2;Mozzarella sticks (Large);side;Large;1;5.98;0.026;5.98;;0.0;30.60;0.00;30.60;0.78;default;
-order_20261129-103647;Best Burgers;1;Self-service;2026-11-29;10:36:47;Filippo;3;Vegetarian Burger;burger;;1;7.30;0.026;7.30;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.0;30.60;0.00;30.60;0.78;default;

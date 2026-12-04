@@ -1,0 +1,10 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;1;Premium Beef Burger;burger;;9.50;0.026;Sesame bun, Premium beef patty, Emmental slice, Rocket salad, Tomato slices, Caramelized onion, Burger sauce;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;2;Still water (Medium);drink;Medium;2.50;0.026;;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;3;Sparkling water (Large);drink;Large;2.88;0.026;;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;4;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;5;Iced tea (Large);drink;Large;4.02;0.026;;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;6;Custom burger;burger;;8.20;0.026;Sesame bun, Breaded cod patty, Emmental slice, Pickles, Rocket salad, Lettuce, Raw onion;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;7;Side salad (Small);side;Small;3.23;0.026;;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;8;Vegetarian Burger;burger;;7.30;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.0;46.71;0.00;46.71;1.18;default;2
+order_20261201-193840;Best Burgers;1;Self-service;2026-12-01;19:38:40;Elena;9;Still water (Large);drink;Large;2.88;0.026;;0.0;46.71;0.00;46.71;1.18;default;2

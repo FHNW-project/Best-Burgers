@@ -32,7 +32,7 @@ CSV_COLUMNS = [
     # order details (number and date are the most important)
     "order_number", "store", "register", "cashier", "date", "time", "customer",
     # item details (one item per row, item_no is the row number)
-    "item_no", "item_name", "category", "size", "quantity", "unit_price", "vat_rate", "item_total", "ingredients",
+    "item_no", "item_name", "category", "size", "unit_price", "vat_rate", "ingredients",
     # financial details / order totals (the same on every row, only count from first row)
     "discount_rate", "subtotal", "discount", "total", "vat_amount", "payment_method", "rating",
 ]
@@ -103,7 +103,6 @@ def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS
         writer = csv.DictWriter(f, fieldnames=CSV_COLUMNS, delimiter=DELIMITER)
         writer.writeheader()
         for number, item in enumerate(order, start=1):
-            quantity = item.get("quantity", 1)
             writer.writerow({
                 "order_number": order_number,
                 "store": STORE,
@@ -116,10 +115,8 @@ def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS
                 "item_name": item_name(item),
                 "category": item_category(item),
                 "size": item.get("size", ""),
-                "quantity": quantity,
                 "unit_price": f"{item['price']:.2f}",
                 "vat_rate": VAT_RATES[item_category(item)],
-                "item_total": f"{item['price'] * quantity:.2f}",
                 "ingredients": item_ingredients(item),
                 "discount_rate": discount_rate,
                 "subtotal": f"{totals['subtotal']:.2f}",

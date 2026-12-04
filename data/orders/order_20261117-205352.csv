@@ -1,0 +1,11 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;1;Cola (Medium);drink;Medium;3.50;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;2;Orange juice (Small);drink;Small;3.40;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;3;Lemonade (Large);drink;Large;4.02;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;4;Orange juice (Small);drink;Small;3.40;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;5;Apple juice (Large);drink;Large;4.60;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;6;Garlic dip (Large);side;Large;1.03;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;7;Menu: Fish Burger + Side salad + Orange juice;menu;Small;12.83;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;8;Apple juice (Small);drink;Small;3.40;0.026;;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;9;Menu: Custom burger + Side salad + Cola;menu;Small;17.00;0.026;Wholegrain bun, Beef patty, Breaded cod patty, Lettuce, Rocket salad, Rocket salad;0.15;56.16;8.42;47.74;1.21;default;4
+order_20261117-205352;Best Burgers;1;Self-service;2026-11-17;20:53:52;Anna;10;Cola Zero (Small);drink;Small;2.98;0.026;;0.15;56.16;8.42;47.74;1.21;default;4

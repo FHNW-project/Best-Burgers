@@ -1,0 +1,6 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261117-181413;Best Burgers;1;Self-service;2026-11-17;18:14:13;Ben;1;Vegan Burger;burger;;7.90;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.0;34.52;0.00;34.52;0.87;default;1
+order_20261117-181413;Best Burgers;1;Self-service;2026-11-17;18:14:13;Ben;2;Classic Beef Burger;burger;;7.90;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.0;34.52;0.00;34.52;0.87;default;1
+order_20261117-181413;Best Burgers;1;Self-service;2026-11-17;18:14:13;Ben;3;Menu: Vegetarian Burger + Side salad + Sparkling water;menu;Large;14.54;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.0;34.52;0.00;34.52;0.87;default;1
+order_20261117-181413;Best Burgers;1;Self-service;2026-11-17;18:14:13;Ben;4;Cola Zero (Medium);drink;Medium;3.50;0.026;;0.0;34.52;0.00;34.52;0.87;default;1
+order_20261117-181413;Best Burgers;1;Self-service;2026-11-17;18:14:13;Ben;5;BBQ dip (Small);side;Small;0.68;0.026;;0.0;34.52;0.00;34.52;0.87;default;1

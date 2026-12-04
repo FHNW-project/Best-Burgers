@@ -1,0 +1,9 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;1;Menu: Chicken Burger + Onion rings + Cola;menu;Large;15.60;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;2;Fries (Large);side;Large;4.02;0.026;;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;3;Chicken nuggets (Large);side;Large;6.32;0.026;;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;4;Menu: Fish Burger + Side salad + Coffee;menu;Small;11.98;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;5;Chicken nuggets (Medium);side;Medium;5.50;0.026;;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;6;Menu: Classic Beef Burger + Garlic dip + Beer;menu;Small;12.49;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;7;Coffee (Small);drink;Small;2.55;0.026;;0.0;61.44;0.00;61.44;1.56;default;5
+order_20261117-165643;Best Burgers;1;Self-service;2026-11-17;16:56:43;Emma;8;Cola (Small);drink;Small;2.98;0.026;;0.0;61.44;0.00;61.44;1.56;default;5

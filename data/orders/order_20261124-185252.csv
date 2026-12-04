@@ -1,0 +1,6 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261124-185252;Best Burgers;1;Self-service;2026-11-24;18:52:52;Tim;1;Premium Beef Burger;burger;;9.50;0.026;Sesame bun, Premium beef patty, Emmental slice, Rocket salad, Tomato slices, Caramelized onion, Burger sauce;0.15;25.72;3.86;21.86;0.55;default;3
+order_20261124-185252;Best Burgers;1;Self-service;2026-11-24;18:52:52;Tim;2;Chicken Burger;burger;;6.40;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.15;25.72;3.86;21.86;0.55;default;3
+order_20261124-185252;Best Burgers;1;Self-service;2026-11-24;18:52:52;Tim;3;Iced tea (Large);drink;Large;4.02;0.026;;0.15;25.72;3.86;21.86;0.55;default;3
+order_20261124-185252;Best Burgers;1;Self-service;2026-11-24;18:52:52;Tim;4;Coleslaw (Large);side;Large;3.68;0.026;;0.15;25.72;3.86;21.86;0.55;default;3
+order_20261124-185252;Best Burgers;1;Self-service;2026-11-24;18:52:52;Tim;5;Still water (Small);drink;Small;2.12;0.026;;0.15;25.72;3.86;21.86;0.55;default;3

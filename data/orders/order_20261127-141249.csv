@@ -1,0 +1,12 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;1;Custom burger;burger;;12.40;0.026;Sesame bun, Pork patty, Breaded cod patty, Vegan cheese slice, Tomato slices, Tomato slices, Rocket salad, Raw onion, Burger sauce;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;2;Mozzarella sticks (Large);side;Large;5.98;0.026;;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;3;Vegan Burger;burger;;7.90;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;4;Vanilla milkshake (Medium);drink;Medium;5.50;0.026;;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;5;Menu: Custom burger + Fries + Cola Zero;menu;Small;13.05;0.026;Wholegrain bun, Pork patty, Cheddar slice, Rocket salad, Vegan aioli;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;6;Vegan Burger;burger;;7.90;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;7;Custom burger;burger;;6.50;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Raw onion;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;8;Menu: Custom burger + Ketchup dip + Coffee;menu;Small;11.13;0.026;Wholegrain bun, Breaded cod patty, Emmental slice, Jalapenos, Pickles, Ketchup;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;9;Orange juice (Small);drink;Small;3.40;0.026;;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;10;Iced tea (Medium);drink;Medium;3.50;0.026;;0.15;80.24;12.04;68.20;1.73;default;2
+order_20261127-141249;Best Burgers;1;Self-service;2026-11-27;14:12:49;Alessia;11;Cola Zero (Small);drink;Small;2.98;0.026;;0.15;80.24;12.04;68.20;1.73;default;2

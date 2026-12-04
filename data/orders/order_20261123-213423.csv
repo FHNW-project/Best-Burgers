@@ -1,0 +1,9 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;1;Menu: Custom burger + Fries + Sparkling water;menu;Large;17.60;0.026;Classic bun, Vegan pea protein patty, Breaded cod patty, Lettuce, Caramelized onion, Caramelized onion;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;2;Custom burger;burger;;8.30;0.026;Wholegrain bun, Grilled chicken patty, Cheddar slice, Pickles, Onion in brine, Onion in brine, Jalapenos, Ketchup;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;3;Menu: Chicken Burger + BBQ dip + Sparkling water;menu;Small;9.21;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;4;Apple juice (Large);drink;Large;4.60;0.026;;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;5;Menu: Fish Burger + Fries + Sparkling water;menu;Medium;12.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;6;Custom burger;burger;;6.60;0.026;Sesame bun, Pork patty, Pickles, Vegan aioli, Vegan aioli;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;7;Chicken nuggets (Medium);side;Medium;5.50;0.026;;0.15;67.24;10.09;57.15;1.45;default;4
+order_20261123-213423;Best Burgers;1;Self-service;2026-11-23;21:34:23;Luca;8;Side salad (Small);side;Small;3.23;0.026;;0.15;67.24;10.09;57.15;1.45;default;4

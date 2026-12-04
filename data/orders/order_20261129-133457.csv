@@ -1,2 +1,0 @@
-order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;quantity;unit_price;vat_rate;item_total;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
-order_20261129-133457;Best Burgers;1;Self-service;2026-11-29;13:34:57;Filippo;1;Menu: Fish Burger + Mozzarella sticks + Beer;menu;Large;1;17.35;0.026;17.35;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;17.35;0.00;17.35;0.44;default;

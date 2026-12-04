@@ -1,0 +1,11 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;1;Beer (Small);drink;Small;3.82;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;2;Garlic dip (Small);side;Small;0.77;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;3;Menu: Chicken Burger + BBQ dip + Iced tea;menu;Medium;10.70;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;4;Still water (Medium);drink;Medium;2.50;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;5;Orange juice (Medium);drink;Medium;4.00;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;6;Custom burger;burger;;8.20;0.026;Sesame bun, Vegan pea protein patty, Cheddar slice, Jalapenos, Caramelized onion, Mustard, Burger sauce;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;7;Lemonade (Medium);drink;Medium;3.50;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;8;Still water (Medium);drink;Medium;2.50;0.026;;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;9;Chicken Burger;burger;;6.40;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.0;49.89;0.00;49.89;1.26;default;2
+order_20261116-192035;Best Burgers;1;Self-service;2026-11-16;19:20:35;Mia;10;Custom burger;burger;;7.50;0.026;Sesame bun, Breaded cod patty, Lettuce, Caramelized onion, Rocket salad, Mustard;0.0;49.89;0.00;49.89;1.26;default;2

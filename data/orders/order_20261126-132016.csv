@@ -1,0 +1,11 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;1;Mayonnaise dip (Medium);side;Medium;0.80;0.026;;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;2;Menu: Custom burger + Side salad + Cola Zero;menu;Large;18.99;0.026;Wholegrain bun, Breaded cod patty, Grilled chicken patty, Lettuce, Cucumber slices, Jalapenos, Lettuce;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;3;Menu: Custom burger + BBQ dip + Lemonade;menu;Large;11.04;0.026;Sesame bun, Pork patty, Caramelized onion, Mayonnaise;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;4;Vanilla milkshake (Small);drink;Small;4.67;0.026;;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;5;Lemonade (Small);drink;Small;2.98;0.026;;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;6;Fish Burger;burger;;6.20;0.026;Classic bun, Breaded cod patty, Lettuce, Cucumber slices, Tartare sauce;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;7;Still water (Small);drink;Small;2.12;0.026;;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;8;Orange juice (Medium);drink;Medium;4.00;0.026;;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;9;Menu: Custom burger + Ketchup dip + Lemonade;menu;Large;14.45;0.026;Classic bun, Premium beef patty, Emmental slice, Cheddar slice, Lettuce, Burger sauce;0.0;74.75;0.00;74.75;1.89;default;3
+order_20261126-132016;Best Burgers;1;Self-service;2026-11-26;13:20:16;Samuel;10;Premium Beef Burger;burger;;9.50;0.026;Sesame bun, Premium beef patty, Emmental slice, Rocket salad, Tomato slices, Caramelized onion, Burger sauce;0.0;74.75;0.00;74.75;1.89;default;3
