@@ -1,4 +1,4 @@
-size,nutrition_factor,price_factor,menu_discount,
+size,nutrition_factor,price_factor,menu_discount
 Small,0.75,0.85,0.08
 Medium,1.00,1.00,0.10
 Large,1.50,1.15,0.15
