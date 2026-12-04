@@ -42,6 +42,11 @@ CSV_COLUMNS = [
 def create_order_number(now):
     return f"order_{now:%Y%m%d-%H%M%S}" #order_year+month_day-hour+minute+second
 
+# THIS CREATES A SHORT 3-DIGIT PICKUP NUMBER FOR THE CUSTOMER (Ex: 027) COUNTS INVOICES AND ADDS 1 !!!
+def create_pickup_number(folder):
+    existing_orders = len(list(Path(folder).glob("order_*.csv")))
+    return f"{existing_orders % 999 + 1:03d}"
+
 
 # THIS RETURNS THE ITEM TYPE/CATEGORY 
 def item_category(item):
@@ -96,6 +101,7 @@ def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS
 
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
+    pickup_number = create_pickup_number(folder)
     file_path = folder / f"{order_number}.csv"
 
 # NOW THE LOOP BEGINS:
@@ -127,4 +133,4 @@ def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS
                 "rating": rating,
             })
 
-    return order_number, file_path
+    return order_number, pickup_number, file_path
