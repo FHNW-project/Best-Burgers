@@ -4,7 +4,6 @@ import datetime as dt
 import matplotlib.pyplot as plt
 import operator as op
 import numpy as np
-import os
 import pandas as pd
 
 path =  Path("data/orders")
@@ -54,6 +53,7 @@ def sales_overview():
     three_weeks_ago_diff = three_week_ago_revenue - four_week_ago_revenue
 
     #add math error in case the previous week is empty
+    #avoid crash when the previous week had no sales
     if four_week_ago_revenue == 0:
         three_weeks_ago_percent = None
     else:
@@ -65,18 +65,17 @@ def sales_overview():
     if two_week_ago_revenue == 0:
         last_week_percent = None
     else:
-        last_week_ago_percent = last_week_diff / two_week_ago_revenue * 100
-
+        last_week_percent = last_week_diff / two_week_ago_revenue * 100
+    if last_week_revenue == 0:
+        this_week_percent = None
+    else:
+        this_week_percent = this_week_diff / last_week_revenue * 100
     # print (last_week_revenue)
     # print (this_week_revenue)
     # print (revenue_difference_this_week_vs_last_week)
     # print (revenue_difference_last_week_vs_two_weeks_ago)
     # print (revenue_difference_two_weeks_ago_vs_three_weeks_ago)
     # print (revenue_difference_three_weeks_ago_vs_four_weeks_ago)
-
-    # % calculator for bars
-    last_week_percent = last_week_diff / two_week_ago_revenue * 100
-    this_week_percent = this_week_diff / last_week_revenue * 100
 
     #matplotlib bars
     plt.style.use("tableau-colorblind10")
@@ -111,13 +110,17 @@ def sales_overview():
     else:
         last_weeks_ago_label = f"{last_week_diff:+.2f} CHF\n({last_week_percent:+.1f}%)"
 
-    week_diff_change = [
-        f"{four_week_ago_revenue:.2f} CHF",
-        three_weeks_ago_label,
-        two_weeks_ago_label,
-        last_weeks_ago_label,
-        f"{this_week_diff:+.2f} CHF \n ({this_week_percent:+.1f}%)"
-    ]
+    if this_week_percent is None:
+            this_week_label = f"{this_week_diff:+.2f} CHF\n(N/A)"
+    else:
+        this_week_label = f"{this_week_diff:+.2f} CHF\n({this_week_percent:+.1f}%)"
+        week_diff_change = [
+            f"{four_week_ago_revenue:.2f} CHF",
+            three_weeks_ago_label,
+            two_weeks_ago_label,
+            last_weeks_ago_label,
+            this_week_label
+        ]
 
     bars = plt.bar (week_labels, week_revenues)
     plt.title("Revenue by week")
@@ -148,7 +151,7 @@ def burger_popularity():
                         
 
 # matplotlib pie
-    plt.style.use("_mpl-gallery-nogrid")
+    plt.style.use("_mpl-gallery")
 
     values = [
         custom_burger_count,
