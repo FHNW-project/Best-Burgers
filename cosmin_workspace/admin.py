@@ -1,7 +1,7 @@
 import time
 from getpass import getpass
 from cosmin_workspace.admin_def import *
-from cosmin_workspace.inventory import show_inventory_plot
+from cosmin_workspace.inventory import show_inventory_plot, add_stock
 
 def admin_login():
     failed_attempts = 0
@@ -27,7 +27,8 @@ def admin_menu():
         print ("3: Customer satisfaction") # Average weekly rating and comparison with the previous week
         print ("4: Inventory") # Remaining quantities of ingredients
         print ("5: Previous orders") # Access to previous orders folder.
-        print ("6: Return to main menu") # Exit admin panel
+        print ("6: Add stock")
+        print ("7: Return to main menu") # Exit admin panel
         selected = input("which menu you want to access? \n")
         if selected == "1":
             sales_overview()
@@ -40,6 +41,8 @@ def admin_menu():
         elif selected == "5":
             previous_orders()
         elif selected == "6":
+            add_stock()
+        elif selected == "7":
             return
         else:
             print ("invalid choice")
