@@ -2,8 +2,14 @@ import csv
 from datetime import datetime
 from pathlib import Path
 import pricing
+from filippo_workspace.menu_def import add_nutrition, nutrition_text
+from filippo_workspace.extradef import order_allergens
 
-# US-9: SAVE ORDER TO INVOICE .CSV @Andrei Oros
+##### USER INTERFACE ELEMENTS #####
+LINE = "="*50
+SPACE = " "*50
+SEP = "\n" + LINE + "\n"
+##### USER INTERFACE ELEMENTS #####
 
 # HERE ARE ALL THE VARIABLES PREPARED FOR THE SAVE_ORDER LOOP.
 
@@ -134,3 +140,73 @@ def save_order(customer_name, order, discount_rate=0.0, rating="", folder=ORDERS
             })
 
     return order_number, pickup_number, file_path
+
+
+# ================================================================================ #
+
+# US-10: BUILD THE RECEIPT (QUITTUNG) FROM THE ORDER @Andrei Oros
+WIDTH = 50
+
+def create_receipt(customer_name, order, order_number, pickup_number, discount_rate=0.0, payment_method=PAYMENT):
+    totals = calculate_totals(order, discount_rate)               # same numbers as the invoice
+    nutrition = add_nutrition(*[item["nutritional_value"] for item in order])
+    allergens = order_allergens(order)
+    line = "-" * WIDTH
+    date = datetime.strptime(order_number, "order_%Y%m%d-%H%M%S")  # same date as the invoice
+
+    receipt = ["=" * WIDTH]
+    for text in (STORE.upper(), "Musterstrasse 1, 4600 Olten", "CHE-123.456.789 MWST"):
+        receipt.append(text.center(WIDTH))
+
+    receipt += [line,
+                SPACE,          
+                "Your pickup number".center(WIDTH),
+                f"- {pickup_number} -".center(WIDTH),
+                SPACE]
+
+    receipt += [line,
+                f"Customer : {customer_name}",
+                f"Cashier  : {CASHIER}",
+                f"Date     : {date:%d.%m.%Y %H:%M}",
+                f"Payment  : {payment_method}",
+                f"Invoice  : {order_number}",
+                line,
+                f"{'No':<3}{'Item':<20}{'Size':<7}{'Price':>7}{'Rate':>6}{'VAT':>7}"]
+
+    # ITEMS
+    for number, item in enumerate(order, start=1):
+        size = item.get("size", "")
+        name = "Menu" if item_category(item) == "menu" else item["name"].replace(f" ({size})", "")
+        rate = VAT_RATES[item_category(item)]
+        vat = item["price"] * rate / (1 + rate)
+        receipt.append(f"{number:<3}{name[:19]:<20}{size:<7}{item['price']:>7.2f}{rate:>6.1%}{vat:>7.2f}")
+        if item_category(item) == "menu":
+            receipt.append(f"   {item['burger']['name']} + {item['side']['name']} + {item['drink']['name']}")
+
+    # TOTALS
+    receipt += [line, f"{'Subtotal (incl. VAT)':<38}CHF{totals['subtotal']:>9.2f}"]
+    if discount_rate:
+        label = f"Student discount {discount_rate:.0%}"
+        receipt.append(f"{label:<38}CHF{-totals['discount']:>9.2f}")
+    receipt += [line,
+                f"{'TOTAL (incl. VAT)':<38}CHF{totals['total']:>9.2f}",
+                line,
+                f"{'VAT included':<38}CHF{totals['vat_amount']:>9.2f}",
+                line,
+                "Nutritional values (whole order):"]
+
+    # NUTRITION + ALLERGENS
+    for value in nutrition_text(nutrition).split(" - "):
+        receipt.append(f"{value}")
+    receipt.append(line)
+    if allergens == "none":
+        receipt.append("Your order contains no allergens.")
+    else:
+        receipt.append("Take care, your order contains allergens!")
+        receipt.append(f"\n>>> {allergens}")
+
+    # THANK YOU
+    receipt += [line,                
+                f"Thank you, {customer_name}, see you the next time!".center(WIDTH),
+                "=" * WIDTH]
+    return "\n".join(receipt)

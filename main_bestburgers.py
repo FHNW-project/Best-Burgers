@@ -78,7 +78,7 @@ while True:
                     discount_rate = 0.0
                     if filippo_workspace.extradef.ask_yes_no("Are you a student?\n"):
                         print(SEP)
-                        if input("Please type your Student ID (1234): ").strip() == pricing.STUDENT_ID:
+                        if input("Please type your Student ID (Hint: 1234): ").strip() == pricing.STUDENT_ID:
                             discount_rate = pricing.STUDENT_DISCOUNT
                             print(SPACE)
                             print(f"The Student ID is valid: {discount_rate:.0%} discount applied.")
@@ -102,21 +102,21 @@ while True:
                     print(SEP)
 
                     print("Payment initiated\n", end="", flush=True)
-                    for _ in range(4):
-                        time.sleep(0.25)
-                        print(".", end="", flush=True)
+                    for _ in range(3):
+                        time.sleep(0.1)
+                        print(".....", end="", flush=True)
                     
                     time.sleep(1)
                     print(SPACE)
                     print("\nProcessing Payment\n", end="", flush=True)
-                    for _ in range(8):
-                        time.sleep(0.25)
-                        print("...", end="", flush=True)
+                    for _ in range(10):
+                        time.sleep(0.1)
+                        print(".....", end="", flush=True)
                 
-                    time.sleep(2)
+                    time.sleep(1)
                     print(SPACE)
                     print("\nPayment confirmed!")
-                    time.sleep(2)
+                    time.sleep(1)
                     print(SEP)         
                 
 #if order is not confirmed they can choose between starting a new order, or quit the program
@@ -145,13 +145,17 @@ while True:
 
 # >>>> HERE COMES THE PRINTED RECEIPT 
             print(SEP)
-            print(f"Printing Receipt with your order pickup number") #.......
-            print(SEP)
-            print(f"Your pickup number is: {pickup_number}")   
-            print(SPACE)   
-            print(f"Thank you, {customer_name}, see you the next time!")    
-            print(SEP)
+            print("Printing the receipt with your pickup number\n", end="", flush=True)            
+            for _ in range(10):
+                time.sleep(0.1)
+                print(".....", end="", flush=True)
+            print(SPACE)              
+            receipt = order_save.create_receipt(customer_name, order, order_number, pickup_number, discount_rate)
+            print(SPACE)
+            print(receipt)
             print(SPACE * 5)
+            time.sleep(5)
+            
 #admin pannel
     else:
         print("Ciao Admin!")
