@@ -3,12 +3,14 @@ import filippo_workspace
 import cosmin_workspace
 import pricing
 import order_save
+import time
 from cosmin_workspace import inventory
 from cosmin_workspace.rating import rating_system
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "="*50
 SPACE = " "*50
+SEP = "\n" + LINE + "\n"
 ##### USER INTERFACE ELEMENTS #####
 
 while True:
@@ -71,10 +73,51 @@ while True:
                     if not_enough:
                         print(f"Sorry, we don't have enough: {', '.join(not_enough)}")
                         order_confirmation = False
-# >>>> HERE IS THE STUDENT DISCOUNT ==== NEEDS BETTER STUDENT ID RULES!!!           
+# HERE IS THE STUDENT DISCOUNT       
                 if order_confirmation:
-                    discount_rate = pricing.STUDENT_DISCOUNT if filippo_workspace.extradef.ask_yes_no("Are you a student?\n") and input("Student ID:\n").strip() == pricing.STUDENT_ID else 0.0
+                    discount_rate = 0.0
+                    if filippo_workspace.extradef.ask_yes_no("Are you a student?\n"):
+                        print(SEP)
+                        if input("Please type your Student ID (1234): ").strip() == pricing.STUDENT_ID:
+                            discount_rate = pricing.STUDENT_DISCOUNT
+                            print(SPACE)
+                            print(f"The Student ID is valid: {discount_rate:.0%} discount applied.")
+                            
+                        else:
+                            print(SPACE)
+                            print("The Student ID is invalid: discount declined.")
+                            
+# HERE IT SHOWS THE TOTAL COST WITH OR WITHOUT DISCOUNT
+                    print(SEP)                    
                     order_save.total_vat_final(order, discount_rate)
+
+# HERE COMES THE PAYMENT CONFIRMATION
+                    print(SEP)
+                    payment = input(f"Choose your payment method:\n1. Cash\n2. Card\n3. Twint\n\n").strip()
+                    while payment not in ("1", "2", "3"):
+                        print(SEP)
+                        print("Invalid choice, please enter 1, 2 or 3.")
+                        print(SEP)
+                        payment = input(f"Choose your payment method:\n1. Cash\n2. Card\n3. Twint\n\n").strip()
+                    print(SEP)
+
+                    print("Payment initiated\n", end="", flush=True)
+                    for _ in range(4):
+                        time.sleep(0.25)
+                        print(".", end="", flush=True)
+                    
+                    time.sleep(1)
+                    print(SPACE)
+                    print("\nProcessing Payment\n", end="", flush=True)
+                    for _ in range(8):
+                        time.sleep(0.25)
+                        print("...", end="", flush=True)
+                
+                    time.sleep(2)
+                    print(SPACE)
+                    print("\nPayment confirmed!")
+                    time.sleep(2)
+                    print(SEP)         
                 
 #if order is not confirmed they can choose between starting a new order, or quit the program
                 if not order_confirmation:
@@ -88,25 +131,27 @@ while True:
                         print(f"\nYour order has been cancelled, {customer_name}.")
                         print(f"\n{LINE}")
                         break
-
-            # HERE WE MUST CONTINUE THE PROGRAM > WHEN NO > THIS IS YOUR ORDER TOTAL > PAY? DISCOUNT? CANCEL?
-            # AND AFTER PAYMENT > LEAVE A REVIEW FROM 1 TO 5 !!!.
         else:
             print(f"See you the next time {customer_name}.\n{LINE}\n")
 
-# HERE THE SAVE_INVOICE BEGINS #
+# HERE THE RATING SURVEY
         if order:
             rating = rating_system()
             inventory.consume(order)
             inventory.save()
+
+# HERE THE SAVE_INVOICE BEGINS           
             order_number, pickup_number, file_path = order_save.save_order(customer_name, order, discount_rate=discount_rate, rating=rating)
-            print(LINE)
-            print(SPACE)
+
+# >>>> HERE COMES THE PRINTED RECEIPT 
+            print(SEP)
+            print(f"Printing Receipt with your order pickup number") #.......
+            print(SEP)
             print(f"Your pickup number is: {pickup_number}")   
             print(SPACE)   
             print(f"Thank you, {customer_name}, see you the next time!")    
-            print(SPACE)   
-            print(LINE)
+            print(SEP)
+            print(SPACE * 5)
 #admin pannel
     else:
         print("Ciao Admin!")

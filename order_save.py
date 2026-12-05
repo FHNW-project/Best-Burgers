@@ -88,7 +88,7 @@ def calculate_totals(order, discount_rate):
 # CALCULATE THE FINAL COST - DISCOUNT (INCLUDING THE CALCULATED VAT)
 def total_vat_final(order, discount_rate=0.0):
     totals = calculate_totals(order, discount_rate)
-    print(f"Total to pay: CHF {totals['total']:.2f} (incl. {pricing.VAT_REDUCED:.1%} VAT: CHF {totals['vat_amount']:.2f})")
+    print(f"Total to be payed: CHF {totals['total']:.2f} (incl. {pricing.VAT_REDUCED:.1%} VAT: CHF {totals['vat_amount']:.2f})")
     return totals
 
 # THIS SETS UP THE FILE: calls the variables from above
