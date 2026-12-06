@@ -1,0 +1,12 @@
+order_number;store;register;cashier;date;time;customer;item_no;item_name;category;size;unit_price;vat_rate;ingredients;discount_rate;subtotal;discount;total;vat_amount;payment_method;rating
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;1;Menu: Vegetarian Burger + Ketchup dip + Cola Zero;menu;Small;10.96;0.026;Wholegrain bun, Vegan pea protein patty, Emmental slice, Lettuce, Tomato slices, Raw onion, Mayonnaise;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;2;Side salad (Medium);side;Medium;3.80;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;3;Classic Beef Burger;burger;;7.90;0.026;Sesame bun, Beef patty, Cheddar slice, Lettuce, Tomato slices, Pickles, Raw onion, Burger sauce;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;4;Custom burger;burger;;7.30;0.026;Sesame bun, Vegan pea protein patty, Pickles, Onion in brine, Pickles, Ketchup, Mustard;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;5;Chicken Burger;burger;;6.40;0.026;Classic bun, Grilled chicken patty, Cheddar slice, Lettuce, Tomato slices, Mayonnaise;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;6;Coleslaw (Small);side;Small;2.72;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;7;Coffee (Large);drink;Large;3.45;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;8;Lemonade (Large);drink;Large;4.02;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;9;Still water (Large);drink;Large;2.88;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;10;Vegan Burger;burger;;7.90;0.026;Wholegrain bun, Vegan pea protein patty, Vegan cheese slice, Rocket salad, Tomato slices, Onion in brine, Vegan aioli;0.15;61.15;9.17;51.98;1.32;default;5
+order_20261210-183405;Best Burgers;1;Self-service;2026-12-10;18:34:05;Paul;11;Beer (Small);drink;Small;3.82;0.026;;0.15;61.15;9.17;51.98;1.32;default;5
