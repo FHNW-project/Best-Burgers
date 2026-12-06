@@ -8,7 +8,6 @@ question = extradef.ask_yes_no
 nextstep = "Let's go to the next step!"
 LINE = "="*50
 
-
 #load ingredients from Csv file
 def load_ingredients(filename="csv lists/ingredients.csv"):
     ingredients = []
@@ -41,6 +40,7 @@ cheeses = menu_for("cheese")
 vegetables = menu_for("vegetable")
 sauces = menu_for("sauce")
 #---------
+
 def customburger_recap(ingredients, ids):
     nutritional_value = nutritional_calculator(ids)
     price = sum(ingredients_by_id[i]["price"] for i in ids)
@@ -53,6 +53,7 @@ def customburger_recap(ingredients, ids):
     print(pricing.subtotal_burger(ids, ingredients_by_id))
     print(LINE)
     return price, nutritional_value
+
 
 def customburger_function():
     customburger_ingredients=[]

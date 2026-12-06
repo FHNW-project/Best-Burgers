@@ -8,6 +8,7 @@ def nutrition_text(nutrition):
             f"Sugar: {nutrition['sugar']:.1f} g - Protein: {nutrition['protein']:.1f} g - "
             f"Fiber: {nutrition['fiber']:.1f} g")
 
+
 #load the sizes from the csv file and changing the format from text to float number
 def load_sizes(filename="csv lists/sizes.csv"):
     sizes=[]
@@ -18,9 +19,11 @@ def load_sizes(filename="csv lists/sizes.csv"):
             row["menu_discount"]= float(row["menu_discount"])
             sizes.append(row)
     return sizes
+
 #creation of the dictionary for sizes
 sizes= load_sizes()
 size_menu = {str(number): item for number, item in enumerate(sizes, start=1)}
+
 
 #def to choose the size
 def choose_size():
@@ -37,8 +40,10 @@ def choose_size():
     print(f"{LINE}\n")
     return size_menu[size_choice]
 
+
 def scale_nutrition(nutrition, factor):
     return {name: value * factor for name, value in nutrition.items()}
+
 
 def add_nutrition(*nutritions):
     total = {}
@@ -46,6 +51,7 @@ def add_nutrition(*nutritions):
         for name, value in nutrition.items():
             total[name] = total.get(name, 0) + value
     return total
+
 
 def make_menu(burger,side,drink,size):
     full_price = burger["price"]+(side["price"]+drink["price"])*size["price_factor"]
@@ -57,7 +63,6 @@ def make_menu(burger,side,drink,size):
         scale_nutrition(side["nutritional_value"], size["nutrition_factor"]),
         scale_nutrition(drink["nutritional_value"], size["nutrition_factor"]),
     )
-    
     return{
         "type": "menu",
         "size": size["size"],
@@ -68,6 +73,7 @@ def make_menu(burger,side,drink,size):
         "ids": burger["ids"] + side["ids"] + drink["ids"],
         "nutritional_value": {name: round(value, 1) for name, value in nutrition.items()}
     }
+
 
 def menu_function(burger):
      size = choose_size()

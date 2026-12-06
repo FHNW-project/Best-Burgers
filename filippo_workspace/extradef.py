@@ -19,6 +19,7 @@ def ask_yes_no(question):
         answer= input(question).strip().lower()
     return answer in ("yes", "ye", "y", "1")
 
+
 def order_allergens(order):
     found = []
     for item in order:
@@ -30,6 +31,7 @@ def order_allergens(order):
     if not found:
         return "none"
     return ", ".join(found) 
+
 
 def order_recap(order):
     for number, item in enumerate(order, start=1):

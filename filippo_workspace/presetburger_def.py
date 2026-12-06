@@ -15,10 +15,13 @@ def load_preset(filename="csv lists/preset_burgers.csv"):
             presetburger.append(row)
     return presetburger
 
+
 presetburger = load_preset()
+
 
 def preset_menu_for():
     return {str(number): item for number, item in enumerate(presetburger, start=1)}
+
 
 #definition to get the allergens information from the ingredients.csv and check if they are double or they don't have it
 def presetburger_allergens(ids):
@@ -28,6 +31,7 @@ def presetburger_allergens(ids):
             if allergen != "none":
                 found.add(allergen)
     return sorted(found)
+
 
 preset_menu = preset_menu_for()
 #function to order the preset burger

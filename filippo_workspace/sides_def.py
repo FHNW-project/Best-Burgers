@@ -14,13 +14,16 @@ def load_sides(filename="csv lists/sides.csv"):
             sides.append(row)
     return sides
 
+
 sides = load_sides()
 inventory.register("csv lists/sides.csv", sides)
+
 
 #creating the menu for the sides
 def sides_menu_for():
     return{str(number): item for number, item in enumerate(sides, start =1)}
 sides_menu = sides_menu_for()
+
 
 def side_function(price_factor = 1.0, nutrition_factor = 1.0):
     #beginning side order

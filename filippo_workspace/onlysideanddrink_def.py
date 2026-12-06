@@ -1,9 +1,11 @@
 import filippo_workspace
 
+
 def onlyside_function():
     size = filippo_workspace.menu_def.choose_size()
     side = filippo_workspace.sides_def.side_function(size["price_factor"], size["nutrition_factor"])
     return side_size(side, size)
+
 
 def side_size(side, size):
     price = side["price"]*size["price_factor"]
@@ -24,6 +26,7 @@ def onlydrink_function():
     size = filippo_workspace.menu_def.choose_size()
     drink = filippo_workspace.drinks_def.drinks_function(size["price_factor"], size["nutrition_factor"])
     return drink_size(drink, size)
+
 
 def drink_size(drink, size):
     price = drink["price"]* size["price_factor"]

@@ -16,8 +16,10 @@ def load_drinks(filename="csv lists/drinks.csv"):
             drinks.append(row)
     return drinks
 
+
 drinks = load_drinks()
 inventory.register("csv lists/drinks.csv", drinks)
+
 #creating the drinks menu and giving a sequence number to the drinks
 def drinks_menu_for():
     return{str(number): item for number, item in enumerate(drinks, start=1)}
@@ -47,6 +49,7 @@ def drinks_function(price_factor = 1.0, nutrition_factor = 1.0):
     chosen= drinks_menu[drinks_choice]
     print(f"Perfect, you chose {chosen["name"]}.")
     print(f"{LINE}\n")
+    
     return {
         "type": "drink",
         "name": chosen["name"], 
