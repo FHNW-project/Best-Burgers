@@ -6,6 +6,8 @@ STUDENT_ID = "1234"
 
 ##### USER INTERFACE ELEMENTS #####
 LINE = "-"*50
+LIINE = "="*50
+SEP = "\n" + LIINE + "\n"
 
 #-----------------------------------------------------------#
 
@@ -20,7 +22,7 @@ def subtotal_prompt(order):
     total = subtotal(order)
     if total == 0:
         return ""
-    return f"Your Subtotal is now: CHF {total:.2f} (incl. VAT)  "
+    return f"Your Subtotal is now: CHF {total:.2f} (incl. VAT)\n{SEP}"
 
 
 def subtotal_burger(ingredient_ids, ingredients_by_id):

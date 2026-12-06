@@ -1,5 +1,6 @@
 import filippo_workspace
 from cosmin_workspace import inventory
+import pricing
 
 LINE = "="*50
 
@@ -48,6 +49,7 @@ def order_recap(order):
     print(f"Total nutrition: {filippo_workspace.menu_def.nutrition_text(total_nutrition)}")
     print(f"Allergens: {order_allergens(order)}")
     print(f"Total: CHF {total:.2f}")
+    print(f"\n{pricing.subtotal_prompt(order)}")
     order_confirmation = ask_yes_no(f"\nDo you confirm your order?\n")
     print(f"\n{LINE}\n")
     return order_confirmation
