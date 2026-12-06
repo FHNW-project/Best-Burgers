@@ -114,13 +114,13 @@ def sales_overview():
             this_week_label = f"{this_week_diff:+.2f} CHF\n(N/A)"
     else:
         this_week_label = f"{this_week_diff:+.2f} CHF\n({this_week_percent:+.1f}%)"
-        week_diff_change = [
-            f"{four_week_ago_revenue:.2f} CHF",
-            three_weeks_ago_label,
-            two_weeks_ago_label,
-            last_weeks_ago_label,
-            this_week_label
-        ]
+    week_diff_change = [
+        f"{four_week_ago_revenue:.2f} CHF",
+        three_weeks_ago_label,
+        two_weeks_ago_label,
+        last_weeks_ago_label,
+        this_week_label
+    ]
 
     bars = plt.bar (week_labels, week_revenues)
     plt.title("Revenue by week")
