@@ -16,7 +16,7 @@ def ask_yes_no(question):
     while answer not in ("yes", "ye", "y", "1", "no", "n", "2"):
         print("")
         print("Invalid choice, please answer yes or no.")
-        answer= input(question).strip().lower()
+        answer= input(f"{question}1. Yes\n2. No\n\n").strip().lower()
     return answer in ("yes", "ye", "y", "1")
 
 

@@ -11,16 +11,14 @@ LINE = "="*50
 #load ingredients from Csv file
 def load_ingredients(filename="csv lists/ingredients.csv"):
     ingredients = []
-    try:
-        with open(filename, newline="", encoding="utf=8") as f:
-            for row in csv.DictReader(f):
+    with open(filename, newline="", encoding="utf=8") as f:
+        for row in csv.DictReader(f):
                 row["price"] = float(row["price"])
                 row["calories"]=int(row["calories"])
                 row["quantity"] = int(row["quantity"])
                 ingredients.append(row)
-        return ingredients
-    except:
-        print("Upss, file is disappeared.")
+    return ingredients
+
 
 #connecting the ingredient by the id to the ingredient name
 ingredients = load_ingredients()
