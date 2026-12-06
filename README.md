@@ -266,69 +266,70 @@ best_burger/
 
 ### UPDATED STRUCTURE
 
+```mermaid
 flowchart TD
-    start["Start"] --> ask_name["Ask customer name"]
-    ask_name --> check_admin{"Name = admin?"}
+start["Start"] --> ask_name["Ask customer name"]
+ask_name --> check_admin{"Name = admin?"}
 
-    %% ADMIN
-    check_admin -->|Yes| password{"Password correct?<br/>max 3 attempts"}
-    password -->|No| ask_name
-    password -->|Yes| admin_menu["Admin menu"]
-    admin_menu --> sales["1. Sales overview"]
-    admin_menu --> popularity["2. Burger popularity"]
-    admin_menu --> ratings["3. Customer satisfaction"]
-    admin_menu --> stock["4. Inventory"]
-    admin_menu --> prev_orders["5. Previous orders"]
-    admin_menu --> add_stock["6. Add stock"]
-    admin_menu -->|7. Return| ask_name
+%% ADMIN
+check_admin -->|Yes| password{"Password correct?<br/>max 3 attempts"}
+password -->|No| ask_name
+password -->|Yes| admin_menu["Admin menu"]
+admin_menu --> sales["1. Sales overview"]
+admin_menu --> popularity["2. Burger popularity"]
+admin_menu --> ratings["3. Customer satisfaction"]
+admin_menu --> stock["4. Inventory"]
+admin_menu --> prev_orders["5. Previous orders"]
+admin_menu --> add_stock["6. Add stock"]
+admin_menu -->|7. Return| ask_name
 
-    %% CUSTOMER
-    check_admin -->|No| place_order{"Place an order?"}
-    place_order -->|No| goodbye["See you next time"] --> ask_name
-    place_order -->|Yes| order_menu["Ordering menu<br/>+ subtotal incl. VAT"]
+%% CUSTOMER
+check_admin -->|No| place_order{"Place an order?"}
+place_order -->|No| goodbye["See you next time"] --> ask_name
+place_order -->|Yes| order_menu["Ordering menu<br/>+ subtotal incl. VAT"]
 
-    order_menu -->|1| custom["Custom burger:<br/>bun, patty, cheese,<br/>vegetables, sauce"]
-    order_menu -->|2| preset["Preset burger"]
-    order_menu -->|3| side_only["Only side + size"]
-    order_menu -->|4| drink_only["Only drink + size"]
+order_menu -->|1| custom["Custom burger:<br/>bun, patty, cheese,<br/>vegetables, sauce"]
+order_menu -->|2| preset["Preset burger"]
+order_menu -->|3| side_only["Only side + size"]
+order_menu -->|4| drink_only["Only drink + size"]
 
-    custom --> ask_menu{"Make a menu?"}
-    preset --> ask_menu
-    ask_menu -->|Yes| make_menu["Choose side, drink, size"]
-    ask_menu -->|No| add_item["Add to order"]
-    make_menu --> add_item
-    side_only --> add_item
-    drink_only --> add_item
+custom --> ask_menu{"Make a menu?"}
+preset --> ask_menu
+ask_menu -->|Yes| make_menu["Choose side, drink, size"]
+ask_menu -->|No| add_item["Add to order"]
+make_menu --> add_item
+side_only --> add_item
+drink_only --> add_item
 
-    add_item --> show_subtotal["Show subtotal"]
-    show_subtotal --> more{"Order something else?"}
-    more -->|Yes| order_menu
-    more -->|No| recap["Order recap:<br/>items, nutrition,<br/>allergens, subtotal"]
+add_item --> show_subtotal["Show subtotal"]
+show_subtotal --> more{"Order something else?"}
+more -->|Yes| order_menu
+more -->|No| recap["Order recap:<br/>items, nutrition,<br/>allergens, subtotal"]
 
-    recap --> confirm{"Confirm order?"}
-    confirm -->|Yes| stock_check{"Enough stock?"}
-    stock_check -->|No| restart
-    confirm -->|No| restart{"Start again?"}
-    restart -->|Yes| order_menu
-    restart -->|No| cancelled["Order cancelled"] --> ask_name
+recap --> confirm{"Confirm order?"}
+confirm -->|Yes| stock_check{"Enough stock?"}
+stock_check -->|No| restart
+confirm -->|No| restart{"Start again?"}
+restart -->|Yes| order_menu
+restart -->|No| cancelled["Order cancelled"] --> ask_name
 
-    %% CHECKOUT
-    stock_check -->|Yes| student{"Are you a student?"}
-    student -->|Yes| student_id{"Valid Student ID?"}
-    student_id -->|Yes| discount["15% discount applied"]
-    student_id -->|No| no_discount["Discount declined"]
-    student -->|No| total
-    discount --> total["Show total incl. VAT"]
-    no_discount --> total
+%% CHECKOUT
+stock_check -->|Yes| student{"Are you a student?"}
+student -->|Yes| student_id{"Valid Student ID?"}
+student_id -->|Yes| discount["15% discount applied"]
+student_id -->|No| no_discount["Discount declined"]
+student -->|No| total
+discount --> total["Show total incl. VAT"]
+no_discount --> total
 
-    total --> payment["Choose payment:<br/>Cash, Card, TWINT"]
-    payment --> paid["Payment confirmed"]
-    paid --> rating["Rate order 1-5<br/>or skip"]
-    rating --> consume["Update stock"]
-    consume --> save["Save order to<br/>data/orders/order_YYYYMMDD-HHMMSS.csv"]
-    save --> receipt["Print receipt<br/>with pickup number"]
-    receipt --> wait["Wait 5 seconds"]
-    wait --> ask_name
+total --> payment["Choose payment:<br/>Cash, Card, TWINT"]
+payment --> paid["Payment confirmed"]
+paid --> rating["Rate order 1-5<br/>or skip"]
+rating --> consume["Update stock"]
+consume --> save["Save order to<br/>data/orders/order_YYYYMMDD-HHMMSS.csv"]
+save --> receipt["Print receipt<br/>with pickup number"]
+receipt --> wait["Wait 5 seconds"]
+wait --> ask_name
 
 ### UPDATED FUNCTION TREE
 
