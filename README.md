@@ -330,9 +330,11 @@ consume --> save["Save order to<br/>data/orders/order_YYYYMMDD-HHMMSS.csv"]
 save --> receipt["Print receipt<br/>with pickup number"]
 receipt --> wait["Wait 5 seconds"]
 wait --> ask_name
+```
 
 ### UPDATED FUNCTION TREE
 
+```text
 Best-Burgers/
 ├── main_bestburgers.py              # main loop: name → order → pay → save → receipt
 ├── pricing.py                       # VAT rates, student discount, subtotals
@@ -371,3 +373,4 @@ Best-Burgers/
 │   └── sizes.csv
 ├── data/orders/                     # one order_YYYYMMDD-HHMMSS.csv per paid order
 └── README.md
+```
