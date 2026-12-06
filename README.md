@@ -1,57 +1,29 @@
 # Best Burger KIOSK
 ### A project made by Group-H from FHNW BIT BASEL 26PT
 
-## 💡 Idea (OLD ONE)
+## 💡 Idea
 Our Idea stems from the desire to create the Best Burger to satisfy every type of dietary requirement. 
 
 To do this, we’ve developed this program where customers can choose to build their own burger from scratch or select one of the options we’ve already created.
 
 Customers can choose to pair the burger with a side dish and a drink to create a meal, or purchase just the burger. Once they have made their selection, they will see the nutritional information and price before proceeding to checkout.
 
-## NEW 💡 IDEA - MAYBE USE THIS ONE?
-Best Burger is a self-service ordering console for a take-away burger shop. Customers can build their own burger from scratch or choose a preset burger, and turn it into a menu with a side and a drink. They can also order just a side or a drink.
-
-While ordering, customers see their subtotal, nutritional values and allergens. Students can get a discount. Customers pay by Cash, Card or TWINT and get a printed receipt with a pickup number. Every order is saved, so the owner can check sales, ratings and stock in an admin panel.
-
 ## 📝 Analysis
 
-### 🤔 problem (OLD)
-People who love burgers (who) experience long queues and waiting times (what) during the ordering process of a custom burger at the casheer (where), resulting in frustrated customers/employees and a higher risk of mistakes (why).
-
-### 🤔 UPDATED PROBLEM
+### 🤔 PROBLEM
 People who love burgers (who) wait in long queues and lose time (what) when they order a custom burger at the cashier (where). This leads to frustrated customers and staff, wrong orders, and no clear overview of prices, nutrition or allergens (why).
 
 ## 💡 Scenario
 Best Burger solves the problem of frustrated customers and employees in a Take-Away Imbiss by allowing the user create their own custom burger in a console, by selecting from a defined list of ingredients, automatically showing the costs and the nutritional values, getting discounts, paying and generate an invoice with the order number, without waiting in line.
-
-### UPDATED 💡 SCENARIO
-Best Burger replaces the cashier with a console the customer uses on their own:
-
-1. The customer enters their name and builds a custom burger, picks a preset burger, or orders only a side or drink.
-2. After every step they see their subtotal (incl. VAT).
-3. Before checkout they see a recap with all items, nutritional values and allergens, and can confirm, restart or cancel.
-4. Students can enter their Student ID for a 15% discount. The final total with VAT is then shown.
-5. The customer pays with Cash, Card or TWINT and can rate the order from 1 to 5.
-6. The order is saved as a CSV file, and a receipt with a pickup number is printed. After 5 seconds the program is ready for the next customer.
-
-The owner logs in with the name admin and a password. They can see sales, burger popularity, ratings, stock and previous orders, and add new stock.
+The owner logs in with the name admin and a password. They can see various insights how the business operates.
 
 ### 👤 User Roles
 | Role | Description |
 |------|-------------|
-| **Customer** | Orders burgers and wants to know what they have ordered, how much they need to pay and nutritional values of the order. |
-| **Owner** | Runs the Burger shop, maintains the menu, keeps records of all sales and checks weekly reports. |
+| **Customer** | Orders burgers, menus, sides and drinks. Wants to know what they ordered, how much it costs (with VAT and discount), and the nutritional values and allergens. Pays, rates the order and gets a receipt with a pickup number.|
+**Student** | A customer who can enter a valid Student ID to get a 15% discount. |
+| **Owner** | Runs the Burger shop, maintains the stock, check various insights about the operational part and can see all the orders. |
 
-### 👤 UPDATED USER ROLES
-Role      Description
-
-Customer	    Orders burgers, menus, sides and drinks. Wants to know what they ordered,
-                how much it costs (with VAT and discount), and the nutritional values and allergens. Pays, rates the order and gets a receipt with a pickup number.
-
-Student 	    A customer who can enter a valid Student ID to get a 15% discount.
-
-Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales overview,
-                burger popularity, customer ratings, stock and previous orders, and adds stock when ingredients run low.
 
 ## 👥 User stories:
 
@@ -165,19 +137,7 @@ Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales over
 - Given the owner has accessed the Admin Panel with the right password, when they open the weekly report, then the average rating of the week is shown with one decimal (e.g. “Average rating: 4.3”).
 - Given no ratings exist for the week, when the owner opens the weekly report, then the message “No ratings yet” is displayed instead of the average.
 
-
-## how it works
-1. The program starts by asking for the customer's name. Then the customer chooses between a preset burger, a custom burger, or extras only.
-    1.1. The owner will have a dedicated name that will open the admin side of the program.
-    1.2. The owner can access the recipes or weekly sales reports
-
-2. For preset burgers, the customer selects one of the available burgers and can add a menu with sides and a drink.
-
-3. For custom burgers, the customer chooses the bun, patty, patty size, vegetables, and sauce. After that, they can add sides and a drink.
-
-4. Before finishing, the program shows the total price and nutritional values. The customer can continue ordering, cancel the order, or choose a payment method. After the payment method is selected, the program generates a unique order number and saves the order details to a file.
-
-### UPDATED HOW IT WORKS
+### HOW IT WORKS
 1. Start: the program asks for a name. If the name is admin, the admin panel opens after the password (3 attempts). Any other name starts a customer order.
 2. Ordering: the customer chooses a custom burger, a preset burger, only a side, or only a drink. A burger can become a menu (side + drink + size). The subtotal (incl. VAT) is shown after every step.
 3. Recap: all items, nutritional values, allergens and the subtotal are shown. The customer confirms, restarts or cancels. The stock is checked here.
