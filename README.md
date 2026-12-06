@@ -91,9 +91,9 @@ Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales over
 - As a customer, I want to rate my order after receiving the invoice, so that the owner knows how satisfied customers are.
 
 **Acceptance criteria:**
-- Given the invoice has been created, when it is printed on the screen, then the program asks “Rate your order from 1 to 5 (or press Enter to skip): “.
-- Given the customer is asked for a rating, when they enter an integer between 1 and 5, then the rating is saved with the order number and the date in the file ratings.csv in the data folder.
-- Given the customer is asked for a rating, when they press Enter without typing anything, then no rating is saved and the program continues.
+- Given the invoice has been created, when it is printed on the screen, then the program asks “Rate your order from 1 to 5“.
+- Given the customer is asked for a rating, when they enter an integer between 1 and 5, then the rating is saved with the order number and the date in the order csv files, attached to the order the user has placed.
+- Given the customer is asked for a rating, when they don't enter anything for 10 seconds, then no rating is saved and the program continues.
 - Given the rating was saved, when the program continues, then the message “Thank you for your rating!” is displayed.
 ---
 #### US-5: Current subtotal @Andrei Oros
@@ -158,9 +158,9 @@ Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales over
 #### US-11: Admin menu @Andrei Parnia
 - As an owner, I want to have an admin panel, where I can check the previous orders, and get a weekly sales report so I can take data driven decisions on existing and new products.
 **Acceptance criteria:**
-- *Given* the owner needs to check the previous orders, *when* it access the `Admin` menu by entering the `Administrator` name at the greeting screen, *then* it will be able to access the admin panel with a password.
+- *Given* the owner needs to check the previous orders, *when* it access the `Admin` menu by entering the `admin` name at the greeting screen, *then* it will be able to access the admin panel with a password.
 - Given the owner has accessed the Admin Panel when entering the right password, then it will be able to visualize the old orders. If the password is wrong, the program will display the error that the password is wrong, and return to the greeting menu.
-- *Given* the owner needs to understand the sales, *when* accessing the `Admin` menu, *then* can see a weekly report with the total income of the week, total quantity of products sold in a week, and difference in income compared with the previous week.
+- *Given* the owner needs to understand the sales, *when* accessing the `Admin` menu, *then* can see a weekly report with the total sales of the week, and difference in income compared with the previous 4 weeks.
 - *Given* the owner needs to know the available stock, *when* accessing the `Admin` menu, *then* it can see the available stock of each product it has in the store.
 - Given the owner has accessed the Admin Panel with the right password, when they open the weekly report, then the average rating of the week is shown with one decimal (e.g. “Average rating: 4.3”).
 - Given no ratings exist for the week, when the owner opens the weekly report, then the message “No ratings yet” is displayed instead of the average.
