@@ -21,7 +21,7 @@ def admin_login():
     return False
 
 def admin_menu():
-    while "selected" != 8:
+    while "selected" != "7":
         print ("1: Sales overview") # Weekly revenue and total orders
         print ("2: Burger popularity") # Custom vs preset burgers
         print ("3: Customer satisfaction") # Average weekly rating and comparison with the previous week
