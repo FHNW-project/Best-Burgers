@@ -15,10 +15,10 @@ SEP = "\n" + LINE + "\n"
 
 while True:
     order = []   # every new customer starts with an empty order
-    customer_name = input(f"Welcome to Best Burger.\nWhat is your name?\n")
+    customer_name = input(f"Welcome to Best Burger.\nWhat is your name?\n").strip()
     while customer_name == "":
         print("Please enter your name, it cannot be empty.")
-        customer_name = input(f"What is your name?\n")
+        customer_name = input(f"What is your name?\n").strip()
     print("")
    
     if customer_name != "admin":
