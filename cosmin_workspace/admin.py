@@ -7,7 +7,7 @@ def admin_login():
     failed_attempts = 0
     while failed_attempts < 3:
         password = getpass("Please enter the password: ")
-        if password == "1":
+        if password == "password":
             print ("Welcome to the admin panel\n")
             admin_menu()
             return True
