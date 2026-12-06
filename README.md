@@ -194,81 +194,6 @@ Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales over
 ```mermaid
 flowchart TD
 start["Start"] --> ask_name["Ask customer name"]
-ask_name --> check_admin["Username = admin?"]
-check_admin -->|Yes| admin_menu["Admin menu"]
-admin_menu --> password["admin password"]
-check_admin -->|No| order_type["Choose order type"]
-password --> invoices["check invoices"]
-password --> report["Check weekly report"]
-invoices --> download["Download"]
-report --> check_ratings["Ratings this week?"]
-check_ratings -->|Yes| show_avg["Show average rating"]
-check_ratings -->|No| no_ratings["Show No ratings yet"]
-show_avg --> download
-no_ratings --> download
-
-order_type --> preset_burger["Preset burger"]
-order_type --> custom_burger["Custom burger"]
-order_type --> extras_only["Extras only"]
-
-preset_burger --> select_preset["Select preset burger"]
-select_preset --> ask_menu["Ask if menu"]
-ask_menu -->|Yes| choose_menu_items["Choose side, drink, size"]
-ask_menu -->|No| skip_menu["Skip menu"]
-
-custom_burger --> choose_bun["Choose bun"]
-choose_bun --> choose_patty_type["Choose patty type"]
-choose_patty_type --> choose_patty_size["Choose patty size"]
-choose_patty_size --> choose_vegetables["Choose vegetables"]
-choose_vegetables --> choose_sauce["Choose sauce"]
-choose_sauce --> ask_menu
-
-extras_only --> choose_menu_items
-
-choose_menu_items --> show_summary["Show price and nutrition"]
-skip_menu --> show_summary
-show_summary --> continue_order["Continue order"]
-show_summary --> go_payment["Go to payment"]
-show_summary --> cancel_order["Cancel order"]
-
-continue_order --> order_type
-go_payment --> payment_options["Choose payment options"]
-
-payment_options --> confirm_payment["Confirm payment"]
-confirm_payment --> generate_order_number["Generate unique order number"]
-generate_order_number --> save_order["Save order details to file"]
-save_order --> show_goodbye["Show order number and goodbye"]
-show_goodbye --> ask_rating["Ask rating 1 to 5 or Enter to skip"]
-ask_rating -->|Enter| delay["wait 20 seconds"]
-ask_rating -->|1 to 5| save_rating["Save rating to ratings.csv"]
-ask_rating -->|Anything else| invalid_rating["Show Invalid rating"]
-invalid_rating --> ask_rating
-save_rating --> thanks["Show Thank you for your rating"]
-thanks --> delay
-delay -->|Start new order| ask_name
-```
-## Function tree
-
-```text
-best_burger/
-├── main.py
-├── menu_data.py
-├── calculators.py
-├── order.py
-├── data/
-│   ├── ingredients.csv
-│   ├── preset_burgers.csv
-│   ├── sides.csv
-│   ├── drinks.csv
-│   └── orders.csv
-└── README.md
-```
-
-### UPDATED STRUCTURE
-
-```mermaid
-flowchart TD
-start["Start"] --> ask_name["Ask customer name"]
 ask_name --> check_admin{"Name = admin?"}
 
 %% ADMIN
@@ -332,7 +257,7 @@ receipt --> wait["Wait 5 seconds"]
 wait --> ask_name
 ```
 
-### UPDATED FUNCTION TREE
+### Function Tree
 
 ```text
 Best-Burgers/
