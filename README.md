@@ -1,25 +1,57 @@
-# Best burger
-### A project made by Group-H from FHNW
-## 💡 Idea
+# Best Burger KIOSK
+### A project made by Group-H from FHNW BIT BASEL 26PT
+
+## 💡 Idea (OLD ONE)
 Our Idea stems from the desire to create the Best Burger to satisfy every type of dietary requirement. 
 
 To do this, we’ve developed this program where customers can choose to build their own burger from scratch or select one of the options we’ve already created.
 
 Customers can choose to pair the burger with a side dish and a drink to create a meal, or purchase just the burger. Once they have made their selection, they will see the nutritional information and price before proceeding to checkout.
 
+## NEW 💡 IDEA - MAYBE USE THIS ONE?
+Best Burger is a self-service ordering console for a take-away burger shop. Customers can build their own burger from scratch or choose a preset burger, and turn it into a menu with a side and a drink. They can also order just a side or a drink.
+
+While ordering, customers see their subtotal, nutritional values and allergens. Students can get a discount. Customers pay by Cash, Card or TWINT and get a printed receipt with a pickup number. Every order is saved, so the owner can check sales, ratings and stock in an admin panel.
+
 ## 📝 Analysis
 
-### 🤔 problem
+### 🤔 problem (OLD)
 People who love burgers (who) experience long queues and waiting times (what) during the ordering process of a custom burger at the casheer (where), resulting in frustrated customers/employees and a higher risk of mistakes (why).
+
+### 🤔 UPDATED PROBLEM
+People who love burgers (who) wait in long queues and lose time (what) when they order a custom burger at the cashier (where). This leads to frustrated customers and staff, wrong orders, and no clear overview of prices, nutrition or allergens (why).
 
 ## 💡 Scenario
 Best Burger solves the problem of frustrated customers and employees in a Take-Away Imbiss by allowing the user create their own custom burger in a console, by selecting from a defined list of ingredients, automatically showing the costs and the nutritional values, getting discounts, paying and generate an invoice with the order number, without waiting in line.
+
+### UPDATED 💡 SCENARIO
+Best Burger replaces the cashier with a console the customer uses on their own:
+
+1. The customer enters their name and builds a custom burger, picks a preset burger, or orders only a side or drink.
+2. After every step they see their subtotal (incl. VAT).
+3. Before checkout they see a recap with all items, nutritional values and allergens, and can confirm, restart or cancel.
+4. Students can enter their Student ID for a 15% discount. The final total with VAT is then shown.
+5. The customer pays with Cash, Card or TWINT and can rate the order from 1 to 5.
+6. The order is saved as a CSV file, and a receipt with a pickup number is printed. After 5 seconds the program is ready for the next customer.
+
+The owner logs in with the name admin and a password. They can see sales, burger popularity, ratings, stock and previous orders, and add new stock.
 
 ### 👤 User Roles
 | Role | Description |
 |------|-------------|
 | **Customer** | Orders burgers and wants to know what they have ordered, how much they need to pay and nutritional values of the order. |
 | **Owner** | Runs the Burger shop, maintains the menu, keeps records of all sales and checks weekly reports. |
+
+### 👤 UPDATED USER ROLES
+Role      Description
+
+Customer	    Orders burgers, menus, sides and drinks. Wants to know what they ordered,
+                how much it costs (with VAT and discount), and the nutritional values and allergens. Pays, rates the order and gets a receipt with a pickup number.
+
+Student 	    A customer who can enter a valid Student ID to get a 15% discount.
+
+Owner (Admin)	Logs in with a password (3 attempts). Checks the weekly sales overview,
+                burger popularity, customer ratings, stock and previous orders, and adds stock when ingredients run low.
 
 ## 👥 User stories:
 
@@ -64,13 +96,14 @@ Best Burger solves the problem of frustrated customers and employees in a Take-A
 - Given the customer is asked for a rating, when they press Enter without typing anything, then no rating is saved and the program continues.
 - Given the rating was saved, when the program continues, then the message “Thank you for your rating!” is displayed.
 ---
-#### US-5: Current costs @Andrei Oros
-- As a customer, I want to see the current subtotal with VAT included after every decision at every step of the order, so that I know when to stop ordering.
+#### US-5: Current subtotal @Andrei Oros
+- As a customer, I want to see my subtotal (incl. VAT) while I order, so that I know how much I am spending.
 
 **Acceptance criteria:**
-- Given the Customer navigates through the ordering process, when they have to make a choice at every step, then the Current Cost (Subtotal incl. VAT) is showed in the prompt.
-- Given the Subtotal shows in the prompt, when it's value is above 0, then it's formated like "Your Subtotal is now CHF 123.45 (incl. VAT)  | " and followed by the prompt "Enter your selection: "
-- Given the Shopping Basket is empty, when the Customer navigates through the Program, then the subtotal is not showing.
+- Given the basket has items, when the ordering menu is shown, then Your Subtotal is now: CHF xx.xx (incl. VAT) is shown above "Enter your selection".
+- Given the customer added an item, when they are asked "Would you like to order something else?", then the updated subtotal is shown.
+- Given the customer builds a custom burger, when they add ingredients, then the burger subtotal is shown.
+- Given the basket is empty, then no subtotal is shown.
 ---
 #### US-6: Nutritional values and allergens @Andrei Parnia
 - As a customer, I want to know the  nutritional values and allergens of my selected products.
@@ -78,38 +111,51 @@ Best Burger solves the problem of frustrated customers and employees in a Take-A
 **Acceptance criteria:**
 - *Given* different products or elements of a product have different nutritional values, **when** the customer orders a product or builds a burger, nutritional values will be calculated *then* the `calories`, `Fats`, `Sugars`, `Protein` and `Fibers` will be displayed on the screen.
 - *Given* the customer is decided on a product, *when* it goes to payment, it will have displayed the final nutritional values, *then* the customer knows the total nutritional values and allergens (e.g. Allergens: gluten, milk)
+
 ---
-#### US-7: Costs and Taxes @Andrei Oros
-- As a customer, I want to see the Final Order, the Total Cost, the Subtotal, the VAT rate, and VAT amount before checking out, to make sure they have ordered everything right.
+
+#### US-7: Total, VAT and student discount @Andrei Oros
+- As a customer, I want to see my final total with VAT and use my student status for a discount, so that I know exactly what I pay.
 
 **Acceptance criteria:**
-- Given the Customer finished ordering, when they are selecting to "Finish your order", then the ordered items are listed in the format "Item number, Item Name, Pieces ordered, Item price, VAT rate"
-- Given the Customer is not sure about the Order, when they are at the Final Order page, then they have the option to "Cancel the Order".
+- Given the customer finished ordering, when the recap is shown, then all items, nutrition, allergens and the subtotal are listed, and they can confirm or restart/cancel.
+- Given the order is confirmed, when they are asked "Are you a student?", then they answer yes or no.
+- Given they answer yes, when they enter a valid Student ID, then 15% is taken off; if the ID is invalid, the discount is declined.
+- Given the discount step is done, then the total is shown as Total to be payed: CHF xx.xx (incl. 2.6% VAT: CHF x.xx).
+
 ---
-#### US-8: Discounts for Students @Andrei Oros
-- As a Customer, I also want to apply my student status during the final order review, so that I can receive a discount on my purchase.
+
+#### US-8: Payment method @Andrei Oros
+- As a customer, I want to choose how I pay, so that I can use my preferred payment method.
 
 **Acceptance criteria:**
-- Given the customer is on the Final Order page, when they are asked if they are a Student, then they have to confirm with yes or no.
-- Given the customer answered the question, when they confirm their Student Status, then they asked for the Matriculation Number to validate the eligibility or to bypass the step.
-- Given the customer entered their Matriculation number, when the eligibility is confirmed, then the 10% discount is applied to the Total Cost.
-- Given the discount is confirmed, when the Total Cost is updated, then the Customer can go further to check-out.
-- Given the customer is not interested in the Student Discount, when they are facing the Final Order page, they can ignore "Cancel your Order", "Student Discount" and select "Continue to Payment".
+- Given the total is shown, when the payment menu appears, then the customer can choose 1. Cash, 2. Card or 3. TWINT.
+- Given the customer types anything else, then "Invalid choice" is shown and they are asked again.
+- Given a valid choice, when the payment runs, then "payment initiated", "Processing" and "payment confirmed!" are shown.
 
 ---
 
-#### US-9: Receiving an Invoice @Andrei Oros
-- As a customer, after the payment is succesful I want to receive a printed invoice with the order number and all the details so I can pickup the order, and for tax purposes.
+#### US-9: Save the order to CSV @Andrei Oros
+- As an owner, I want every paid order saved to a file, so that I can check old orders and sales later.
 
 **Acceptance criteria:**
-- After the payment is accepted, the details of the order are written to a new .txt file stored in the orders folder, so that the customer gets a printed copy and the order gets processed.
-- The invoice file is created, it is named by the date and the order number, so they can be filtered by date and have unique series.
-- The invoice saves the following details: business location, date of the order, client name, order number, items per piece ordered with their respective cost and VAT rate,
-  the total nutritional value, alergens contained, subtotal and total cost, payment method, and a good bye message, so that the customer has a clear record of it's purchase.
-- Given the Invoice is ready, when the data is printed on the screen in the console, then the program counts down 20 seconds until it resets to the first step "Hello".
-- After the creation of the invoice file, they should be accesible by the Administrator, so that they can be used for further processes
+- Given the payment is confirmed, when the order is saved, then a file order_YYYYMMDD-HHMMSS.csv is created in data/orders/.
+- Given the file is created, then each item is one row with name, category, size, price, VAT rate and ingredients.
+- Given the file is created, then each row also has the date, time, customer, subtotal, discount, total, VAT amount, payment method and rating.
+
 ---
-#### US-10: Admin menu @Andrei Parnia
+
+#### US-10: Printed receipt with pickup number @Andrei Oros
+- As a customer, I want a receipt with a pickup number after paying, so that I can collect my order and keep a record.
+
+**Acceptance criteria:**
+- Given the order is saved, when the receipt is printed, then it shows the shop address, customer, date, payment method, invoice number and a 3-digit pickup number.
+- Given the receipt is printed, then each item has its size, price, VAT rate and VAT amount, followed by subtotal, discount (if any), total and VAT included.
+- Given the receipt is printed, then the nutritional values and allergens of the whole order are shown, followed by a thank-you message.
+- Given the receipt is shown, when 5 seconds have passed, then the program goes back to "What is your name?".
+---
+
+#### US-11: Admin menu @Andrei Parnia
 - As an owner, I want to have an admin panel, where I can check the previous orders, and get a weekly sales report so I can take data driven decisions on existing and new products.
 **Acceptance criteria:**
 - *Given* the owner needs to check the previous orders, *when* it access the `Admin` menu by entering the `Administrator` name at the greeting screen, *then* it will be able to access the admin panel with a password.
@@ -118,6 +164,30 @@ Best Burger solves the problem of frustrated customers and employees in a Take-A
 - *Given* the owner needs to know the available stock, *when* accessing the `Admin` menu, *then* it can see the available stock of each product it has in the store.
 - Given the owner has accessed the Admin Panel with the right password, when they open the weekly report, then the average rating of the week is shown with one decimal (e.g. “Average rating: 4.3”).
 - Given no ratings exist for the week, when the owner opens the weekly report, then the message “No ratings yet” is displayed instead of the average.
+
+
+## how it works
+1. The program starts by asking for the customer's name. Then the customer chooses between a preset burger, a custom burger, or extras only.
+    1.1. The owner will have a dedicated name that will open the admin side of the program.
+    1.2. The owner can access the recipes or weekly sales reports
+
+2. For preset burgers, the customer selects one of the available burgers and can add a menu with sides and a drink.
+
+3. For custom burgers, the customer chooses the bun, patty, patty size, vegetables, and sauce. After that, they can add sides and a drink.
+
+4. Before finishing, the program shows the total price and nutritional values. The customer can continue ordering, cancel the order, or choose a payment method. After the payment method is selected, the program generates a unique order number and saves the order details to a file.
+
+### UPDATED HOW IT WORKS
+1. Start: the program asks for a name. If the name is admin, the admin panel opens after the password (3 attempts). Any other name starts a customer order.
+2. Ordering: the customer chooses a custom burger, a preset burger, only a side, or only a drink. A burger can become a menu (side + drink + size). The subtotal (incl. VAT) is shown after every step.
+3. Recap: all items, nutritional values, allergens and the subtotal are shown. The customer confirms, restarts or cancels. The stock is checked here.
+4. Discount and total: students can enter their Student ID for 15% off. Then the total with VAT is shown.
+5. Payment: the customer chooses Cash, Card or TWINT, and the payment is confirmed.
+6. Rating: the customer can rate the order from 1 to 5 or skip it. The used ingredients are taken out of stock.
+7. Save and receipt: the order is saved as a CSV in data/orders/. A receipt with a pickup number is printed, and after 5 seconds the program starts again.
+8. Admin panel: the owner can see the sales overview, burger popularity, customer ratings, stock and previous orders, and can add stock.
+
+
 
 ## 🚧 Structure
 
@@ -194,14 +264,109 @@ best_burger/
 └── README.md
 ```
 
-## how it works
-1. The program starts by asking for the customer's name. Then the customer chooses between a preset burger, a custom burger, or extras only.
-    1.1. The owner will have a dedicated name that will open the admin side of the program.
-    1.2. The owner can access the recipes or weekly sales reports
+### UPDATED STRUCTURE
 
-2. For preset burgers, the customer selects one of the available burgers and can add a menu with sides and a drink.
+flowchart TD
+    start["Start"] --> ask_name["Ask customer name"]
+    ask_name --> check_admin{"Name = admin?"}
 
-3. For custom burgers, the customer chooses the bun, patty, patty size, vegetables, and sauce. After that, they can add sides and a drink.
+    %% ADMIN
+    check_admin -->|Yes| password{"Password correct?<br/>max 3 attempts"}
+    password -->|No| ask_name
+    password -->|Yes| admin_menu["Admin menu"]
+    admin_menu --> sales["1. Sales overview"]
+    admin_menu --> popularity["2. Burger popularity"]
+    admin_menu --> ratings["3. Customer satisfaction"]
+    admin_menu --> stock["4. Inventory"]
+    admin_menu --> prev_orders["5. Previous orders"]
+    admin_menu --> add_stock["6. Add stock"]
+    admin_menu -->|7. Return| ask_name
 
-4. Before finishing, the program shows the total price and nutritional values. The customer can continue ordering, cancel the order, or choose a payment method. After the payment method is selected, the program generates a unique order number and saves the order details to a file.
+    %% CUSTOMER
+    check_admin -->|No| place_order{"Place an order?"}
+    place_order -->|No| goodbye["See you next time"] --> ask_name
+    place_order -->|Yes| order_menu["Ordering menu<br/>+ subtotal incl. VAT"]
 
+    order_menu -->|1| custom["Custom burger:<br/>bun, patty, cheese,<br/>vegetables, sauce"]
+    order_menu -->|2| preset["Preset burger"]
+    order_menu -->|3| side_only["Only side + size"]
+    order_menu -->|4| drink_only["Only drink + size"]
+
+    custom --> ask_menu{"Make a menu?"}
+    preset --> ask_menu
+    ask_menu -->|Yes| make_menu["Choose side, drink, size"]
+    ask_menu -->|No| add_item["Add to order"]
+    make_menu --> add_item
+    side_only --> add_item
+    drink_only --> add_item
+
+    add_item --> show_subtotal["Show subtotal"]
+    show_subtotal --> more{"Order something else?"}
+    more -->|Yes| order_menu
+    more -->|No| recap["Order recap:<br/>items, nutrition,<br/>allergens, subtotal"]
+
+    recap --> confirm{"Confirm order?"}
+    confirm -->|Yes| stock_check{"Enough stock?"}
+    stock_check -->|No| restart
+    confirm -->|No| restart{"Start again?"}
+    restart -->|Yes| order_menu
+    restart -->|No| cancelled["Order cancelled"] --> ask_name
+
+    %% CHECKOUT
+    stock_check -->|Yes| student{"Are you a student?"}
+    student -->|Yes| student_id{"Valid Student ID?"}
+    student_id -->|Yes| discount["15% discount applied"]
+    student_id -->|No| no_discount["Discount declined"]
+    student -->|No| total
+    discount --> total["Show total incl. VAT"]
+    no_discount --> total
+
+    total --> payment["Choose payment:<br/>Cash, Card, TWINT"]
+    payment --> paid["Payment confirmed"]
+    paid --> rating["Rate order 1-5<br/>or skip"]
+    rating --> consume["Update stock"]
+    consume --> save["Save order to<br/>data/orders/order_YYYYMMDD-HHMMSS.csv"]
+    save --> receipt["Print receipt<br/>with pickup number"]
+    receipt --> wait["Wait 5 seconds"]
+    wait --> ask_name
+
+### UPDATED FUNCTION TREE
+
+Best-Burgers/
+├── main_bestburgers.py              # main loop: name → order → pay → save → receipt
+├── pricing.py                       # VAT rates, student discount, subtotals
+│   ├── subtotal()
+│   ├── subtotal_prompt()
+│   └── subtotal_burger()
+├── order_save.py                    # checkout, saving and receipt
+│   ├── student_discount()
+│   ├── calculate_totals()
+│   ├── total_vat_final()
+│   ├── payment_confirmation()
+│   ├── create_order_number()
+│   ├── create_pickup_number()
+│   ├── item_vat() / item_name() / item_ingredients() / item_category()
+│   ├── save_order()
+│   └── print_receipt()
+├── filippo_workspace/               # customer ordering
+│   ├── extradef.py                  # ordering_menu, ask_yes_no(), order_allergens(), order_recap()
+│   ├── customburger_def.py          # load_ingredients(), menu_for(), customburger_recap(), customburger_function()
+│   ├── presetburger_def.py          # load_preset(), presetburger_allergens(), presetburger_function()
+│   ├── menu_def.py                  # load_sizes(), choose_size(), add_nutrition(), nutrition_text(), make_menu(), menu_function()
+│   ├── sides_def.py                 # load_sides(), side_function()
+│   ├── drinks_def.py                # load_drinks(), drinks_function()
+│   └── onlysideanddrink_def.py      # onlyside_function(), onlydrink_function()
+├── cosmin_workspace/                # admin, stock and rating
+│   ├── admin.py                     # admin_login(), admin_menu()
+│   ├── admin_def.py                 # sales_overview(), burger_popularity(), rating_overview(), previous_orders()
+│   ├── inventory.py                 # missing(), consume(), save(), add_stock(), show_inventory_plot()
+│   ├── rating.py                    # rating_system()
+│   └── nutritional_calc.py          # nutritional_calculator()
+├── csv lists/                       # menu data + stock
+│   ├── ingredients.csv
+│   ├── preset_burgers.csv
+│   ├── sides.csv
+│   ├── drinks.csv
+│   └── sizes.csv
+├── data/orders/                     # one order_YYYYMMDD-HHMMSS.csv per paid order
+└── README.md
