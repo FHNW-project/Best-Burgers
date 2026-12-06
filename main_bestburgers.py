@@ -21,7 +21,7 @@ while True:
     if customer_name != "admin":
         print(f"Welcome to Best burger {customer_name}!")
         print("")
-        #Do you want to place an order?
+#Do you want to place an order?
         answer = filippo_workspace.extradef.ask_yes_no(f"Would you like to place an Order?\n")
         print(f"{LINE}\n") 
 
